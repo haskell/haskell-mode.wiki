@@ -30,7 +30,7 @@ Make a pull request on Github for my-topic-branch. Pull request gets
 merged in. Pull from the official Github remote:
 
     $ git checkout master
-    $ git pull haskell
+    $ git pull haskell master
     
 Delete your topic branch:
 
