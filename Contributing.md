@@ -16,8 +16,7 @@ Hack hack hack! Once changes committed, run git pull on master and try
 to rebase onto it to check whether your work is out of date.
 
     $ git commit -a -m "My topic done."
-    $ git checkout master
-    $ git pull
+    $ git pull haskell master
     $ git checkout my-topic-branch
     $ git rebase master -i
     
@@ -25,13 +24,12 @@ If there are any conflicts, resolve them. Push changes to your Github
 fork:
 
     $ git push origin my-topic-branch
-    
+
 Make a pull request on Github for my-topic-branch. Pull request gets
 merged in. Pull from the official Github remote:
 
-    $ git checkout master
     $ git pull haskell master
-    
+
 Delete your topic branch:
 
     $ git branch -D my-topic-branch
