@@ -14,3 +14,13 @@ https://help.ubuntu.com/community/EnvironmentVariables#Session-wide_environment_
 
 Or you can make a bash script to run Emacs and change your Emacs
 launching shortcut to run that instead.
+
+Another approach (helpful when running Emacs as a daemon) is to set the PATH inside Emacs by adding something like this to your `~/.emacs`:
+
+    (setenv "PATH"
+      (concat
+       (getenv "HOME") "/bin" ":"
+       (getenv "HOME") "/.cabal/bin" ":"
+       (getenv "PATH")
+      )
+    )
