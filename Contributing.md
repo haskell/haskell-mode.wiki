@@ -12,7 +12,7 @@ Start our topic branch:
 
     $ git branch my-topic-branch
 
-Hack hack hack! Once changes committed, run git pull on master and try
+Hack hack hack! Once changes committed (c.f. [github commit message format](https://github.com/blog/926-shiny-new-commit-styles)), run git pull on master and try
 to rebase onto it to check whether your work is out of date.
 
     $ git commit -a -m "My topic done."
