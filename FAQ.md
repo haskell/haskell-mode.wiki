@@ -25,4 +25,4 @@ Another approach (helpful when running Emacs as a daemon) is to set the PATH ins
       )
     )
 
-Or if you have `~/.cabal/bin` in your shell's `PATH` variable, try using the `exec-path-from-shell` package (available on Marmalade and Melpa); if you install it via Emacs' package interface then no customisation should be necessary.
+Or if you have `~/.cabal/bin` in your shell's `PATH` variable, try using the `exec-path-from-shell` package (available on Marmalade and Melpa); if you install it via Emacs' package interface you can just add `(exec-path-from-shell-initialize)` to your `~/.emacs` (otherwise you'll also need to load the package).
