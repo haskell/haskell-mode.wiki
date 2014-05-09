@@ -19,7 +19,7 @@ evaluation.
     * [[REPL|Haskell Interactive Mode REPL]]
     * [[Querying|Haskell Interactive Mode Querying]]
     * [[Cabal integration|Haskell Interactive Mode Cabal integration]]
-  * [[Inferior Haskell Mode]] (deprecated)
+  * [[Inferior Haskell Mode]]
 
 ### Naming
 
