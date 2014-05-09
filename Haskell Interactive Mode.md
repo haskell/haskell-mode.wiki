@@ -35,6 +35,6 @@ must go through:
     Module 2 -> |*|
                 \_/---------> Process
                                 |
-    Module 3  <--------*---------`
+    Module 3  <--------*--------'
 
 Only one command can run at once, anything else is queued up.
