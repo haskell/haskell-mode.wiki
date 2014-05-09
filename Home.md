@@ -7,6 +7,7 @@ evaluation.
 ### Manual
 
 * [[Installation]]
+* [[Syntax highlighting]]
 * [[Indentation]]
 
 ### Naming
