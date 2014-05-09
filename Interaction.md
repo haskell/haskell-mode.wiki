@@ -1,3 +1,7 @@
+Interaction modes are used for all sorts of things by asking some
+external process that knows about Haskell (e.g. GHCi) for info or
+making it do things.
+
 It's recommended that you use [[Haskell Interactive Mode]], but it's
 still possible to use the old mode. It's worth being aware of the
 differences and why there are two.
