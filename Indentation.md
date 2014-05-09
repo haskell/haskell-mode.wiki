@@ -25,11 +25,11 @@ while in the buffer you want the indentation scheme to be activated
 for. Its source can be browsed
 [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
 
-The recommended way is to add one of turn-on-* commands to
+The recommended way is to add one of `turn-on-*` commands to
 haskell-mode-hook. This can be done either by using M-x
 customize-variable `<RET>` haskell-mode-hook which provides a convenient
 user interface or by adding one of the following three lines to your
-.emacs file:
+`.emacs` file:
 
 * `(add-hook 'haskell-mode-hook 'turn-on-haskell-simple-indent)`
 * `(add-hook 'haskell-mode-hook 'turn-on-haskell-indent)`
