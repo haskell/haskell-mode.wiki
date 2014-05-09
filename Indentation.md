@@ -96,6 +96,57 @@ for each line. The innermost one is chosen in each case, which often
 results in unusable code. Moral: just don't use indent-region with
 haskell-mode.
 
+### Aligning code
+
+Select a region you want to align text within, M-x align-regexp, and type a regexp representing the alignment delimiter.
+
+For example, I often line up my Haddock comments:
+
+``` haskell
+f :: a -- ^ does a
+  -> Foo b -- ^ and b
+  -> c -- ^ to c
+```
+
+Select the region, and let the regexp be: --
+
+``` haskell
+f :: a     -- ^ does a
+  -> Foo b -- ^ and b
+  -> c     -- ^ to c
+```
+
+Of course, this works for just about anything. Personally, I've
+globally bound it to `C-x a r`:
+
+``` lisp
+(global-set-key (kbd "C-x a r") 'align-regexp)
+```
+
+Note that you also just use these rules for telling the aligner about
+Haskell. Once you evaluate this, you can just use M-x align-code,
+which I like to bind to `M-[`.
+
+
+``` lisp
+(add-to-list 'align-rules-list
+             '(haskell-types
+               (regexp . "\\(\\s-+\\)\\(::\\|∷\\)\\s-+")
+               (modes quote (haskell-mode literate-haskell-mode))))
+(add-to-list 'align-rules-list
+             '(haskell-assignment
+               (regexp . "\\(\\s-+\\)=\\s-+")
+               (modes quote (haskell-mode literate-haskell-mode))))
+(add-to-list 'align-rules-list
+             '(haskell-arrows
+               (regexp . "\\(\\s-+\\)\\(->\\|→\\)\\s-+")
+               (modes quote (haskell-mode literate-haskell-mode))))
+(add-to-list 'align-rules-list
+             '(haskell-left-arrows
+               (regexp . "\\(\\s-+\\)\\(<-\\|←\\)\\s-+")
+               (modes quote (haskell-mode literate-haskell-mode))))
+```
+
 ### Structured indentation
 
 Another alternative is to install
