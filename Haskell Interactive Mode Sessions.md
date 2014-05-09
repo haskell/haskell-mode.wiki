@@ -49,3 +49,16 @@ normally with `C-x k RET`. It will prompt
 You can choose `y` to kill the session itself, or `n` to just kill the
 REPL buffer. You can bring it back with `M-x
 haskell-interactive-bring`.
+
+### Menu
+
+To see a list of all sessions you have open with some simple
+statistics about memory usage, etc. run
+
+    M-x haskell-menu
+
+For example:
+
+    foo  14648 08:21:42 214MB /path/to/fpco/foo/  /path/to/fpco/foo/ ghci
+    bar  29119 00:22:03 130MB /path/to/bar/       /path/to/bar/      ghci
+    mu   22575 08:48:20 73MB  /path/to/fpco/mu/   /path/to/fpco/mu/  ghci

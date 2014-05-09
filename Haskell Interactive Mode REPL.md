@@ -38,6 +38,31 @@ Or `C-c C-v`:
 There you can choose `haskell-mode`, for example, to pretty print the
 output as Haskell.
 
+### Presentations
+
+If you have the `present` package installed, you can use the following
+syntax to print anything which is an instance of `Data`:
+
+    λ> :present 123
+    123
+
+It will print data structures lazily:
+
+    λ> :present [1..]
+    [1
+    ,[Integer]]
+
+It shows types when there is an unevaluated field in a
+constructor. You can click the `[Integer]` or press `RET` on it to
+expand further:
+
+    λ> :present [1..]
+    [1
+    ,2
+    ,[Integer]]
+
+Etc. Remember: this only works for instances of `Data.Data.Data`.
+
 ### Auto-completion
 
 If you have GHC version 7.8 and above (or ghci-ng) you can use the

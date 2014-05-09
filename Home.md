@@ -9,8 +9,12 @@ evaluation.
 * [[Installation]]
 * Display
   * [[Syntax highlighting]]
+  * [[Declaration scanning]]
 * Editing
   * [[Indentation]]
+  * [[Import management]]
+  * [[Module templates]]
+  * [[Autoformatting]]
 * [[Interaction]]
   * [[Haskell Interactive Mode]]
     * [[Setup|Haskell Interactive Mode Setup]]
@@ -20,6 +24,7 @@ evaluation.
     * [[REPL|Haskell Interactive Mode REPL]]
     * [[Querying|Haskell Interactive Mode Querying]]
     * [[Cabal integration|Haskell Interactive Mode Cabal integration]]
+    * [[Debugger|Haskell Interactive Mode Debugger]]
   * [[Inferior Haskell Mode]]
 
 ### Naming
