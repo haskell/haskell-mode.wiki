@@ -12,6 +12,7 @@ thanks to this.
 You can find guides to each use-case below:
 
 * [[Setup|Haskell Interactive Mode Setup]]
+* [[Tags/go to definition|Haskell Interactive Mode Tags]]
 * [[Sessions|Haskell Interactive Mode Sessions]]
 * [[Compiling|Haskell Interactive Mode Compiling]]
 * [[REPL|Haskell Interactive Mode REPL]]
