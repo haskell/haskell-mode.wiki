@@ -32,3 +32,17 @@ and down in the history, run `M-p` for previous and `M-n` for next.
 To cancel a running REPL command, run the following:
 
     C-c C-c
+
+### Troubleshooting
+
+If the REPL ever goes funny, you can clear the command queue via:
+
+    M-x haskell-process-clear
+
+Alternatively, you can just restart the process:
+
+    M-x haskell-process-restart
+
+You can also switch to the buffer `*haskell-process-log*`, which can
+be enabled and disabled with the customization variable
+`haskell-process-log`.
