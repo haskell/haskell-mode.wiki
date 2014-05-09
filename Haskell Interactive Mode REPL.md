@@ -22,6 +22,28 @@ To evaluate expressions, simply type one out and hit `RET`.
     λ> 123
     123
 
+### Printing mode
+
+You can choose between printing modes used for the results of
+evaluating expressions. To do that run
+
+    M-x haskell-interactive-toggle-print-mode
+
+Or `C-c C-v`:
+
+``` lisp
+(define-key haskell-interactive-mode-map (kbd "C-c C-v") 'haskell-interactive-toggle-print-mode)
+```
+
+There you can choose `haskell-mode`, for example, to pretty print the
+output as Haskell.
+
+### Auto-completion
+
+If you have GHC version 7.8 and above (or ghci-ng) you can use the
+`TAB` key to auto complete symbols. Underneath, it uses the
+`:complete` command which was added to GHC from 7.8 onwards.
+
 ### History
 
 A history is maintained for the duration of the REPL buffer. To go up
@@ -32,6 +54,10 @@ and down in the history, run `M-p` for previous and `M-n` for next.
 To cancel a running REPL command, run the following:
 
     C-c C-c
+
+### Clear the REPL
+
+Run `C-c C-k` to clear the REPL.
 
 ### Troubleshooting
 
