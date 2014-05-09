@@ -1,0 +1,34 @@
+When GHCi has been launched, it works on a read-eval-print basis. So
+you will be presented with the prompt:
+
+    The lambdas must flow.
+    Changed directory: /path/to/your/project/
+    λ>
+
+### Bringing the REPL
+
+If you don't know where the REPL buffer is, you can always bring it
+with:
+
+    M-x haskell-interactive-bring
+
+Or <code>C-`</code>, if you used the bindings in
+[[the setup|Haskell Interactive Mode Setup]].
+
+### Evaluating expressions
+
+To evaluate expressions, simply type one out and hit `RET`.
+
+    λ> 123
+    123
+
+### History
+
+A history is maintained for the duration of the REPL buffer. To go up
+and down in the history, run `M-p` for previous and `M-n` for next.
+
+### Cancelling commands
+
+To cancel a running REPL command, run the following:
+
+    C-c C-c
