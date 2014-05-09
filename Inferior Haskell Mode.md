@@ -11,7 +11,7 @@ You can configure whether to launch Hugs or GHCi by running
 
 ## Compile and load a module
 
-To load a run the following command:
+To load and compile a file, run the following command:
 
     M-x inferior-haskell-load-file
 

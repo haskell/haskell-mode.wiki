@@ -7,9 +7,14 @@ evaluation.
 ### Manual
 
 * [[Installation]]
-* Editing
+* Display
   * [[Syntax highlighting]]
+* Editing
   * [[Indentation]]
+* Interaction
+  * [[History]]
+  * [[Haskell Interactive Mode]]
+  * [[Inferior Haskell Mode]] (deprecated)
 
 ### Naming
 
