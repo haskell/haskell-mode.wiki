@@ -14,6 +14,11 @@ evaluation.
 * Interaction
   * [[History|Interaction History]]
   * [[Haskell Interactive Mode]]
+    * [[Sessions]]
+    * [[REPL (read-eval-print loop)|REPL]]
+    * [[Loading/compiling files|Loading files]]
+    * [[Info commands]]
+    * [[Cabal commands/building|Cabal commands]]
   * [[Inferior Haskell Mode]] (deprecated)
 
 ### Naming
