@@ -33,9 +33,13 @@ customize-variable `<RET>` haskell-mode-hook which provides a convenient
 user interface or by adding one of the following three lines to your
 `.emacs` file:
 
-* `(add-hook 'haskell-mode-hook 'turn-on-haskell-simple-indent)`
-* `(add-hook 'haskell-mode-hook 'turn-on-haskell-indent)`
-* `(add-hook 'haskell-mode-hook 'turn-on-haskell-indentation)`
+``` lisp
+(add-hook 'haskell-mode-hook 'turn-on-haskell-simple-indent)
+(add-hook 'haskell-mode-hook 'turn-on-haskell-indent)
+(add-hook 'haskell-mode-hook 'turn-on-haskell-indentation)
+```
+
+Now you can use the `TAB` key to indent code.
 
 ### Block-based indentation
 
