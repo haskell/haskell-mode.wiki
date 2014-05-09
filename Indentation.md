@@ -56,7 +56,7 @@ indentation by 4 characters at once.
      (define-key haskell-mode-map (kbd "C-.") 'haskell-move-nested-right)))
 ```
 
-## Using rectangular region commands
+### Using rectangular region commands
 
 Emacs has a set of commands which operate on the region as if it were
 rectangular. This turns out to be extremely useful when dealing with
