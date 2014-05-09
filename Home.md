@@ -6,7 +6,7 @@ evaluation.
 
 ### Manual
 
-* [Installation](wiki/Manual/Installationd)
+* [[Installation]]
 
 ### Naming
 
