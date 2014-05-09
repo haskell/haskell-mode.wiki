@@ -71,4 +71,4 @@ Alternatively, you can just restart the process:
 
 You can also switch to the buffer `*haskell-process-log*`, which can
 be enabled and disabled with the customization variable
-`haskell-process-log`.
+`haskell-process-log`, to see what the cause of your troubles are.
