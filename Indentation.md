@@ -1,3 +1,5 @@
+### Basic indentation
+
 Haskell mode includes three different indentation minor modes with
 different trade-offs:
 
@@ -35,5 +37,68 @@ user interface or by adding one of the following three lines to your
 * `(add-hook 'haskell-mode-hook 'turn-on-haskell-indent)`
 * `(add-hook 'haskell-mode-hook 'turn-on-haskell-indentation)`
 
+### Block-based indentation
+
+By inserting the key bindings for C-, and C-. (these bindings are
+convenient on keyboard layouts where <,> and <.> are adjacent keys) as
+shown below you can interactively de/indent either the following
+nested block or, if a region is active while in Transient Mark Mode
+(see Disabled Transient Mark), de/indent the active region.
+
+By using a numeric prefix argument (see Prefix Command Arguments) you
+can modify the shift-amount; for instance, C-u C-, increases
+indentation by 4 characters at once.
+
+``` lisp
+(eval-after-load "haskell-mode"
+  '(progn
+     (define-key haskell-mode-map (kbd "C-,") 'haskell-move-nested-left)
+     (define-key haskell-mode-map (kbd "C-.") 'haskell-move-nested-right)))
+```
+
+## Using rectangular region commands
+
+Emacs has a set of commands which operate on the region as if it were
+rectangular. This turns out to be extremely useful when dealing with
+whitespace sensitive languages.
+
+* `C-x r o` is "Open Rectangle". It will shift any text within the
+rectangle to the right side. Also see:
+
+* `C-x r t` is "String Rectangle". It will shift any text within the
+rectangle over to the right, and insert a given string prefixing all
+the lines in the region. If comment-region didn't already exist, you
+could use this instead, for example.
+
+* `C-x r d` is "Delete Rectangle". It will delete the contents of the
+rectangle and move anything on the right over.
+
+* `C-x r r` is "Copy Rectangle to Register". It will prompt you for a
+register number so it can save it for later.
+
+* `C-x r g` is "Insert register". This will insert the contents of the
+given register, overwriting whatever happens to be within the target
+rectangle. (So make room)
+
+* `C-x r k` is "Kill rectangle". Delete rectangle and save contents for:
+
+* `C-x r y` is "Yank rectangle". This will insert the contents of the last
+killed rectangle.
+
+As with all Emacs modifier combos, you can type `C-x r C-h` to find out
+what keys are bound beginning with the `C-x r` prefix.
+
+### Do not use indent-region
+
+Using indent-region is generally a bad idea on Haskell code, because
+it would need to know which of the tab-cycle stops you wish to choose
+for each line. The innermost one is chosen in each case, which often
+results in unusable code. Moral: just don't use indent-region with
+haskell-mode.
+
+### Structured indentation
+
 Another alternative is to install
-[structured-haskell-mode](https://github.com/chrisdone/structured-haskell-mode).
+[structured-haskell-mode](https://github.com/chrisdone/structured-haskell-mode),
+which indents code by parsing the code with a full Haskell parser and
+deciding where to indent based on that.
