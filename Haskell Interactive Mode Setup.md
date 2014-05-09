@@ -10,17 +10,8 @@ This enables some handy and benign features.
 (custom-set-variables
   '(haskell-process-suggest-remove-import-lines t)
   '(haskell-process-auto-import-loaded-modules t)
-  '(haskell-process-log t)
-  '(haskell-tags-on-save t))
+  '(haskell-process-log t))
 ```
-
-Enabling [[Haskell Interactive Mode Tags|tags generation]] on save is
-optional, you can remove that line if you want. But it's a handy
-feature, if you decide to use it, make sure to do:
-
-    $ cabal install hasktags
-
-And make sure `hasktags` is in your PATH which Emacs can see.
 
 ### Bindings
 
