@@ -1,4 +1,4 @@
-## Get Emacs
+### Get Emacs
 
 You need to get Emacs 23 or newer.
 
@@ -13,9 +13,9 @@ You need to get Emacs 23 or newer.
 * Windows users can use
   [NTEmacs](http://ntemacs.sourceforge.net/).
 
-## Get haskell-mode
+### Get haskell-mode
 
-### From Github
+#### From Github
 
 To get the latest and greatest features as soon as they are pushed,
 but at the risk of once in a while experiencing a breakage, pull from
@@ -28,7 +28,7 @@ You have to build the file `haskell-mode-autoloads.el`:
     $ cd haskell-mode
     $ make
 
-### From package manager
+#### From package manager
 
 Debian and Ubuntu users can install like this:
 
@@ -36,14 +36,14 @@ Debian and Ubuntu users can install like this:
 
 But be warned, the version will be really old and lame.
 
-### From Marmalade
+#### From Marmalade
 
 Marmalade hosts
 [a fairly regular (monthly) release](http://marmalade-repo.org/packages/haskell-mode).
 
     M-x package-install haskell-mode
 
-### From MELPA
+#### From MELPA
 
 MELPA is a package host for Emacs that updates packages with every
 commit to the development repo of that package. Install the
