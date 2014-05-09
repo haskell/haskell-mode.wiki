@@ -6,7 +6,7 @@ contains a good base setup.
 
 This enables some handy and benign features.
 
-``` haskell
+``` lisp
 (custom-set-variables
   '(haskell-process-suggest-remove-import-lines t)
   '(haskell-process-auto-import-loaded-modules t)
