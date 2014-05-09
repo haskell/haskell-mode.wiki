@@ -11,7 +11,7 @@ evaluation.
   * [[Syntax highlighting]]
 * Editing
   * [[Indentation]]
-* [[History|Interaction]]
+* [[Interaction]]
   * [[Haskell Interactive Mode]]
     * [[Sessions|Haskell Interactive Mode REPL]]
     * [[Compiling|Haskell Interactive Mode Compiling]]
