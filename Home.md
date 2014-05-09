@@ -12,7 +12,7 @@ evaluation.
 * Editing
   * [[Indentation]]
 * Interaction
-  * [[History]]
+  * [[History|Interaction History]]
   * [[Haskell Interactive Mode]]
   * [[Inferior Haskell Mode]] (deprecated)
 
