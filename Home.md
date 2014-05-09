@@ -13,7 +13,7 @@ evaluation.
   * [[Indentation]]
 * [[Interaction]]
   * [[Haskell Interactive Mode]]
-    * [[Setup|Haskell Interactive Mode]]
+    * [[Setup|Haskell Interactive Mode Setup]]
     * [[Sessions|Haskell Interactive Mode Sessions]]
     * [[Compiling|Haskell Interactive Mode Compiling]]
     * [[REPL|Haskell Interactive Mode REPL]]
