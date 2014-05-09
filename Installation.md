@@ -35,7 +35,7 @@ you should enter:
     (load "haskell-mode-autoloads.el")
 
 Now haskell-mode is installed in your Emacs. You now probably want to
-[choose an indentation style|Indentation].
+[[choose an indentation style|Indentation]].
 
 #### From package manager
 
@@ -44,7 +44,7 @@ Debian and Ubuntu users can install like this:
     $ apt-get install haskell-mode
 
 But be warned, the version will be really old and lame. You now
-probably want to [choose an indentation style|Indentation].
+probably want to [[choose an indentation style|Indentation]].
 
 #### From Marmalade
 
@@ -54,7 +54,7 @@ Marmalade hosts
     M-x package-install haskell-mode
 
 You now probably want to
-[choose an indentation style|Indentation].
+[[choose an indentation style|Indentation]].
 
 #### From MELPA
 
@@ -62,4 +62,4 @@ MELPA is a package host for Emacs that updates packages with every
 commit to the development repo of that package. Install the
 [haskell-mode recipe](http://melpa.milkbox.net/#/haskell-mode).
 
-You now probably want to [choose an indentation style|Indentation].
+You now probably want to [[choose an indentation style|Indentation]].
