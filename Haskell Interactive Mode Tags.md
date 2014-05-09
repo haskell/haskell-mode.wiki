@@ -4,7 +4,7 @@ Make sure to install hasktags.
 
 Then add the customization variable to enable tags generation on save:
 
-``` haskell
+``` lisp
 (custom-set-variables
   '(haskell-tags-on-save t))
 ```
