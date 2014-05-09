@@ -15,8 +15,8 @@ evaluation.
   * [[History|Interaction History]]
   * [[Haskell Interactive Mode]]
     * [[Sessions|Haskell Interactive Mode REPL]]
+    * [[Compiling|Haskell Interactive Mode Compiling]]
     * [[REPL|Haskell Interactive Mode REPL]]
-    * [[Loading/compiling|Haskell Interactive Mode Loading files]]
     * [[Querying|Haskell Interactive Mode Querying]]
     * [[Cabal integration|Haskell Interactive Mode Cabal integration]]
   * [[Inferior Haskell Mode]] (deprecated)
