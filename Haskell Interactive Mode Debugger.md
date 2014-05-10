@@ -130,23 +130,26 @@ And we see a backtrace of steps so far:
 To continue stepping, just hit `s` again. Now the context will change
 to:
 
-    main - hello.hs (stopped)
+``` haskell
+main - hello.hs (stopped)
 
-    putStrLn "Hello!"
+putStrLn "Hello!"
 
-    _result :: IO () = _
+_result :: IO () = _
 
-       1 do putStrLn "Hello!" putStrLn "World"
+   1 do putStrLn "Hello!" putStrLn "World"
+```
 
 Hitting `s` once more, we see the context change to:
 
+``` haskell
+putStrLn "World"
 
-    putStrLn "World"
+_result :: IO () = _
 
-    _result :: IO () = _
-
-       2 putStrLn "Hello!"
-       1 do putStrLn "Hello!" putStrLn "World"
+   2 putStrLn "Hello!"
+   1 do putStrLn "Hello!" putStrLn "World"
+```
 
 Finally hitting `s` again will say "Computation finished". Hitting `s`
 a final time will change the display back to:
