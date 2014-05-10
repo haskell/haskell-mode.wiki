@@ -68,6 +68,7 @@ interactive evaluation.
       * [[Setting a breakpoint|Haskell Interactive Mode Debugger#setting-a-breakpoint]]
       * [[Start stepping|Haskell Interactive Mode Debugger#start-stepping]]
       * [[Continue stepping|Haskell Interactive Mode Debugger#continue-stepping]]
+    * [[Architecture|Haskell Interactive Mode Architecture]]
   * [[Inferior Haskell Mode]]
 
 ### Naming
