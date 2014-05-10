@@ -10,6 +10,7 @@ interactive evaluation.
 * Display
   * [[Syntax highlighting]]
   * [[Speedbar]]
+  * [[Browsing Haddocks]]
 * Editing
   * [[Indentation]]
     * [[Basic indentation|Indentation#basic-indentation]]
