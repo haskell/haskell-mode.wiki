@@ -133,7 +133,7 @@ In the background (and you can view this in the buffer
     "
     <- "1
     "
-    <- ""
+    <- "^D"
 
 `^D` is the notation Emacs uses to refer to codepoint `\4`. `M-x
 describe-char` shows:
