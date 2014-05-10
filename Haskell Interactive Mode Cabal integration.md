@@ -79,3 +79,5 @@ each section:
 This will add it to the top of the `build-depends` field in your
 library section. If you have any executables, it will go through each
 of those, prompting, too.
+
+Now you can rebuild with `C-c C-c` again.
