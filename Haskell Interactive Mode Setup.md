@@ -82,6 +82,9 @@ contains a log of incoming/outgoing messages to the GHCi process.
 See also
 [[troubleshooting the REPL|Haskell Interactive Mode REPL#troubleshooting]].
 
+See also
+ [[architecture|Haskell Interactive Mode Architecture#repl-interaction]].
+
 ### All done!
 
 You're all done and ready to go! But wait!
