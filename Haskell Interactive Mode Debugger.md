@@ -121,7 +121,9 @@ _result :: IO () = _
 
 And we see a backtrace of steps so far:
 
-   1 do putStrLn "Hello!" putStrLn "World"
+``` haskell
+1 do putStrLn "Hello!" putStrLn "World"
+```
 
 ### Continue stepping
 
