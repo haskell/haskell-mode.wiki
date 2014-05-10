@@ -69,8 +69,8 @@ whitespace sensitive languages.
 * `C-x r o` is "Open Rectangle". It will shift any text within the
 rectangle to the right side. Also see:
 
-* `C-x r t` is "String Rectangle". It will shift any text within the
-rectangle over to the right, and insert a given string prefixing all
+* `C-x r t` is "String Rectangle". It will replace any text within the
+rectangle with the given string on all
 the lines in the region. If comment-region didn't already exist, you
 could use this instead, for example.
 
