@@ -18,6 +18,7 @@ You can find guides to each use-case below:
   * [[Load into GHCi|Haskell Interactive Mode Compiling#load-into-ghci]]
   * [[Build the Cabal project|Haskell Interactive Mode Compiling#build-the-cabal-project]]
   * [[Reloading modules|Haskell Interactive Mode Compiling#reloading-modules]]
+  * [[Jumping to compile errors|Haskell Interactive Mode Compiling#jumping-to-compile-errors]]
   * [[Auto-removing imports|Haskell Interactive Mode Compiling#auto-removing-imports]]
   * [[Auto-adding of modules to import|Haskell Interactive Mode Compiling#auto-adding-of-modules-to-import]]
   * [[Auto-adding of extensions|Haskell Interactive Mode Compiling#auto-adding-of-extensions]]

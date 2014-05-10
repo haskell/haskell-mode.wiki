@@ -29,6 +29,15 @@ Or `C-u C-c C-l`. It will now reload that module whenever you run `C-c
 C-l` in the future from whatever module you're in. To disable this
 mode, just run `C-u C-c C-l` again.
 
+### Jumping to compile errors
+
+You can use the standard compile error navigation function:
+
+* <code>C-x `</code> — jump to the next error.
+
+Or you can move your cursor to an error in the REPL and hit `RET` to
+jump to it.
+
 ### Auto-removing imports
 
 If the customization variable
