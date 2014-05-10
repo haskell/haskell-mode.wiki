@@ -51,8 +51,7 @@ To run some common Cabal commands, just run:
 
     M-x haskell-process-cabal
 
-Or `C-c c`. This is commonly used to do `cabal install`, `cabal
-haddock`, `cabal configure`, etc.
+Or `C-c c`. This is commonly used to do `install`, `haddock`, `configure`, etc.
 
 ### Auto-adding of dependencies
 
