@@ -52,32 +52,3 @@ To run some common Cabal commands, just run:
     M-x haskell-process-cabal
 
 Or `C-c c`. This is commonly used to do `install`, `haddock`, `configure`, etc.
-
-### Auto-adding of dependencies
-
-When doing a build, you will sometimes get a message from GHC like:
-
-    src/ACE/Tokenizer.hs:11:18: Could not find module `Data.Attoparsec.Text' …
-        It is a member of the hidden package `attoparsec-0.11.1.0'.
-
-This message contains all the necessary information to add this to
-your .cabal file, so you will be prompted to add it to your .cabal
-file:
-
-    Add `attoparsec' to ace.cabal? (y or n)  y
-
-If you hit `y`, it will prompt with this:
-
-    attoparsec >= 0.11.1.0
-
-Which you can edit (e.g. do some PVP decision or remove constraints
-entirely), and then it will open up your .cabal file and go through
-each section:
-
-    Add to library? (y or n)  y
-
-This will add it to the top of the `build-depends` field in your
-library section. If you have any executables, it will go through each
-of those, prompting, too.
-
-Now you can rebuild with `C-c C-c` again.
