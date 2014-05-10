@@ -9,7 +9,7 @@ interactive evaluation.
 * [[Installation]]
 * Display
   * [[Syntax highlighting]]
-  * [[Declaration scanning]]
+  * [[Speedbar]]
 * Editing
   * [[Indentation]]
   * [[Import management]]
