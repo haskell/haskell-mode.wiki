@@ -22,6 +22,52 @@ To evaluate expressions, simply type one out and hit `RET`.
     λ> 123
     123
 
+### Type of expressions
+
+You can use normal `:t` which is part of GHCi to get the type of
+something:
+
+    λ> :t id
+    id :: a -> a
+
+But you can also just write out the value directly,
+
+    λ> id
+    a -> a
+
+and because there's no `Show` instance for `(a -> a)`. This would
+normally yield a compile error:
+
+    <interactive>:297:1:
+    No instance for (Show (a0 -> a0))
+      arising from a use of `print'
+    Possible fix: add an instance declaration for (Show (a0 -> a0))
+    In a stmt of an interactive GHCi command: print it
+
+It will run `:t id` in the background and print out the result. The
+same is true for ambiguous things:
+
+    λ> :t read "a"
+    Read a => a
+
+Because this would normally be an ambiguous constraint:
+
+    <interactive>:300:1:
+    Ambiguous type variable `a0' in the constraint:
+      (Read a0) arising from a use of `read'
+    Probable fix: add a type signature that fixes these type variable(s)
+    In the expression: read \"a\"
+    In an equation for `it': it = read \"a\"
+
+Which is less useful than just printing the type out.
+
+You can disable this behaviour by disabling the customization option:
+
+``` lisp
+(custom-set-variables
+  '(haskell-interactive-types-for-show-ambiguous nil))
+```
+
 ### Printing mode
 
 You can choose between printing modes used for the results of

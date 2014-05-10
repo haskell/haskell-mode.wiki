@@ -42,6 +42,7 @@ interactive evaluation.
     * [[REPL|Haskell Interactive Mode REPL]]
       * [[Bringing the REPL|Haskell Interactive Mode REPL#bringing-the-repl]]
       * [[Evaluating expressions|Haskell Interactive Mode REPL#evaluating-expressions]]
+      * [[Type of expressions|Haskell Interactive Mode REPL#type-of-expressions]]
       * [[Printing mode|Haskell Interactive Mode REPL#printing-mode]]
       * [[Presentations|Haskell Interactive Mode REPL#presentations]]
       * [[Auto-completion|Haskell Interactive Mode REPL#auto-completion]]
