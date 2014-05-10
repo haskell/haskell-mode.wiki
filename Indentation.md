@@ -21,6 +21,7 @@ the layout rule published in the Journal of Functional Programming 8.5
 * **haskell-indentation**: Improved variation of
 turn-on-haskell-indent indentation mode. Rebinds `<RET>` and `<DEL>`,
 so that indentations can be set and deleted as if they were real tabs.
+
 To enable one of these three mutually exclusive indentation schemes,
 you just need call one (and only one!) of the `turn-on-*` commands
 while in the buffer you want the indentation scheme to be activated
@@ -28,8 +29,8 @@ for. Its source can be browsed
 [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
 
 The recommended way is to add one of `turn-on-*` commands to
-haskell-mode-hook. This can be done either by using M-x
-customize-variable `<RET>` haskell-mode-hook which provides a convenient
+haskell-mode-hook. This can be done either by using `M-x
+customize-variable <RET> haskell-mode-hook` which provides a convenient
 user interface or by adding one of the following three lines to your
 `.emacs` file:
 
