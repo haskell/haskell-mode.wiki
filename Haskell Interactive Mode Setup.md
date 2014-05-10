@@ -79,6 +79,9 @@ depending on the type you choose. If it does fail to launch, switch to
 the buffer `*haskell-process-log*` and see what's up. The buffer
 contains a log of incoming/outgoing messages to the GHCi process.
 
+See also
+[[troubleshooting the REPL|Haskell Interactive Mode REPL#troubleshooting]].
+
 ### All done!
 
 You're all done and ready to go! But wait!
