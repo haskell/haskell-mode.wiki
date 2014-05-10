@@ -56,7 +56,9 @@ import it manually:
 In order to make haddock pages a little more palatable (and add syntax
 highlighting to source view), you can add this hook:
 
-    (add-hook 'w3m-display-hook 'w3m-haddock-display)
+``` lisp
+(add-hook 'w3m-display-hook 'w3m-haddock-display)
+```
 
 It's a little rough around the edges, but it's a start.
 
