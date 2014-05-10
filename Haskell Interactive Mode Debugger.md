@@ -50,7 +50,7 @@ and load it into GHCi (`C-c C-l`). Now when you hit `g`
 
     Main - hello.hs
 
-## Setting a breakpoint
+### Setting a breakpoint
 
 To set a breakpoint hit `b` in the debugger buffer. It will prompt for
 a name. Enter `main` and hit `RET`.
@@ -74,7 +74,7 @@ Now the buffer will look like this:
 
     Main - hello.hs
 
-## Start stepping
+### Start stepping
 
 Hit `s` to step through an expression: it will prompt for an
 expression to evaluate and step through. Enter `main` and hit
