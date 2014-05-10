@@ -49,6 +49,36 @@ have in cabal-mode, too:
 (define-key haskell-cabal-mode-map (kbd "C-c c") 'haskell-process-cabal)
 ```
 
+### GHCi process type
+
+***Important***: You will want to choose the kind of GHCi process you
+want. By default it is `ghci`. There is a variety now:
+
+* ghci
+* cabal-repl
+* cabal-dev
+* cabal-ghci
+
+If you are unsure, you can use `ghci`. If you're using a more modern
+Cabal, you can use `cabal-repl`, which will launch `cabal repl` to run
+the GHCi process. This is a handy way to get all your settings
+properly setup in your GHCi.
+
+Customize this setting by running `M-x customize-variable
+haskell-process-type RET`, or by setting the code:
+
+``` lisp
+(custom-set-variables
+  '(haskell-process-type cabal-repl))
+```
+
+### Troubleshooting
+
+Launching your GHCi process can fail when you're first getting setup,
+depending on the type you choose. If it does fail to launch, switch to
+the buffer `*haskell-process-log*` and see what's up. The buffer
+contains a log of incoming/outgoing messages to the GHCi process.
+
 ### All done!
 
 You're all done and ready to go! But wait!
