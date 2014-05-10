@@ -38,7 +38,6 @@ But you can also just write out the value directly,
 and because there's no `Show` instance for `(a -> a)`. This would
 normally yield a compile error:
 
-    <interactive>:297:1:
     No instance for (Show (a0 -> a0))
       arising from a use of `print'
     Possible fix: add an instance declaration for (Show (a0 -> a0))
@@ -52,7 +51,6 @@ same is true for ambiguous things:
 
 Because this would normally be an ambiguous constraint:
 
-    <interactive>:300:1:
     Ambiguous type variable `a0' in the constraint:
       (Read a0) arising from a use of `read'
     Probable fix: add a type signature that fixes these type variable(s)
