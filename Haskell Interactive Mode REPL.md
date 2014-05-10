@@ -70,7 +70,11 @@ You can disable this behaviour by disabling the customization option:
 
 You can choose between printing modes used for the results of
 evaluating expressions. To do that, configure the variable
-`haskell-interactive-mode-eval-mode`.
+`haskell-interactive-mode-eval-mode`. Example:
+
+``` lisp
+(setq haskell-interactive-mode-eval-mode 'haskell-mode)
+```
 
 A handy function you can use is:
 
