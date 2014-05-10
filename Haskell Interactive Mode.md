@@ -18,4 +18,4 @@ You can find guides to each use-case below:
 * [[REPL|Haskell Interactive Mode REPL]]
 * [[Querying|Haskell Interactive Mode Querying]]
 * [[Cabal integration|Haskell Interactive Mode Cabal integration]]
-* [[Architecture|Haskell Interactive Mode Architecture]]
+* [[Debugger|Haskell Interactive Mode Debugger]]
