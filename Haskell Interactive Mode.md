@@ -39,6 +39,7 @@ You can find guides to each use-case below:
   * [[Get identifer type|Haskell Interactive Mode Querying#get-identifer-type]]
   * [[Insert identifier's type as type signature|Haskell Interactive Mode Querying#insert-identifier's-type-as-type-signature]]
   * [[Get identifier info|Haskell Interactive Mode Querying#get-identifier-info]]
+  * [[Presentation mode|Haskell Interactive Mode Querying#presentation-mode]]
   * [[Browse import's module|Haskell Interactive Mode Querying#browse-import's-module]]
 * [[Cabal integration|Haskell Interactive Mode Cabal integration]]
   * [[Cabal building|Haskell Interactive Mode Cabal integration#cabal-building]]
