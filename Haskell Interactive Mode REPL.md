@@ -33,7 +33,7 @@ something:
 But you can also just write out the value directly,
 
     λ> id
-    a -> a
+    id :: a -> a
 
 and because there's no `Show` instance for `(a -> a)`. This would
 normally yield a compile error:
@@ -47,7 +47,7 @@ It will run `:t id` in the background and print out the result. The
 same is true for ambiguous things:
 
     λ> :t read "a"
-    Read a => a
+    read "a" :: Read a => a
 
 Because this would normally be an ambiguous constraint:
 
