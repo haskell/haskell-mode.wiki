@@ -128,7 +128,7 @@ globally bound it to `C-x a r`:
 ```
 
 Note that you also just use these rules for telling the aligner about
-Haskell. Once you evaluate this, you can just use M-x align-code,
+Haskell. Once you evaluate this, you can just use M-x align,
 which I like to bind to `M-[`.
 
 
