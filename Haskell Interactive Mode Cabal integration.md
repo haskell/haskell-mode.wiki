@@ -3,25 +3,6 @@ There's some integration with Cabal in
 [[started a session|Haskell Interactive Mode Sessions]], the features
 below are available.
 
-### Arbitrary cabal commands
-
-To run an arbitrary Cabal command:
-
-    C-u M-x haskell-process-cabal
-
-Or run `C-u C-c c`.
-
-It will prompt for an input, so you can write `configure -fdev`, for example.
-
-### Completing cabal commands
-
-To run some common Cabal commands, just run:
-
-    M-x haskell-process-cabal
-
-Or `C-c c`. This is commonly used to do `cabal install`, `cabal
-haddock`, `cabal configure`, etc.
-
 ### Cabal building
 
 The most common Cabal action is building, so that has a specific command:
@@ -53,6 +34,25 @@ Whereas the complete output is normally:
     In-place registering ace-0.5...
 
 Which is considerably more verbose but rarely useful or interesting.
+
+### Arbitrary cabal commands
+
+To run an arbitrary Cabal command:
+
+    C-u M-x haskell-process-cabal
+
+Or run `C-u C-c c`.
+
+It will prompt for an input, so you can write `configure -fdev`, for example.
+
+### Completing cabal commands
+
+To run some common Cabal commands, just run:
+
+    M-x haskell-process-cabal
+
+Or `C-c c`. This is commonly used to do `cabal install`, `cabal
+haddock`, `cabal configure`, etc.
 
 ### Auto-adding of dependencies
 
