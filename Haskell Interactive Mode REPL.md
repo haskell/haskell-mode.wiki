@@ -69,7 +69,27 @@ You can disable this behaviour by disabling the customization option:
 ### Printing mode
 
 You can choose between printing modes used for the results of
-evaluating expressions. To do that run
+evaluating expressions. To do that, configure the variable
+`haskell-interactive-mode-eval-mode`.
+
+A handy function you can use is:
+
+``` lisp
+(defun haskell-interactive-toggle-print-mode ()
+  (interactive)
+  (setq haskell-interactive-mode-eval-mode
+        (intern
+         (ido-completing-read "Eval result mode: "
+                              '("fundamental-mode"
+                                "haskell-mode"
+                                "espresso-mode"
+                                "ghc-core-mode"
+                                "org-mode")))))
+```
+
+(Add whichever modes you want to use.)
+
+And then run
 
     M-x haskell-interactive-toggle-print-mode
 
