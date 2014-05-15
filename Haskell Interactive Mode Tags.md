@@ -1,4 +1,16 @@
-### Setup
+### Using GHCi
+
+You can bind the following to use GHCi to find definitions of things:
+
+``` lisp
+(define-key haskell-mode-map (kbd "M-.") 'haskell-mode-jump-to-def)
+```
+
+The one problem with this approach is that if your code doesn't compile, GHCi doesn't give any location info. So you need to make sure your code compiles and the modules you want to jump to are loaded.
+
+Alternatively, you can use tags generation, which doesn't require a valid compile. Keep reading for that.
+
+### Tags Setup
 
 Make sure to install hasktags.
 
@@ -38,6 +50,14 @@ To jump to the location of the top-level identifier at point, run
     M-x haskell-mode-tag-find
 
 or `M-.`.
+
+### Hybrid: GHCi and fallback to tags
+
+To use GHCi first and then if that fails to fallback to tags for jumping, use:
+
+``` lisp
+(define-key haskell-mode-map (kbd "M-.") 'haskell-mode-jump-to-def-or-tag)
+```
 
 ### Troubleshooting tags
 
