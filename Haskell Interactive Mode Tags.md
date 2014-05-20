@@ -8,6 +8,8 @@ You can bind the following to use GHCi to find definitions of things:
 
 The one problem with this approach is that if your code doesn't compile, GHCi doesn't give any location info. So you need to make sure your code compiles and the modules you want to jump to are loaded byte-compiled.
 
+**Heads up**: I think that when you restart GHCi you lose location information, even if you have the .o and .hi files lying around. I'm not sure. But sometimes `:i foo` will give `foo is defined in Bar` rather than `foo is defined in /foo/Bar.hs:123:23`.
+
 Alternatively, you can use tags generation, which doesn't require a valid compile. Keep reading for that.
 
 ### Tags Setup
