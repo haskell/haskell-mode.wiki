@@ -69,7 +69,7 @@ haskell-process-type RET`, or by setting the code:
 
 ``` lisp
 (custom-set-variables
-  '(haskell-process-type cabal-repl))
+  '(haskell-process-type 'cabal-repl))
 ```
 
 ### Troubleshooting
