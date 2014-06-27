@@ -5,6 +5,12 @@ Inferior Haskell Mode is defined in the following module:
 It is a mode derived from comint-mode which provides interaction with
 a Haskell REPL. The REPL can be either Hugs or GHCi.
 
+Add the following so that keybindings are activated for using this interaction mode:
+
+``` lisp
+(add-hook 'haskell-mode-hook 'inf-haskell-mode)
+```
+
 You can configure whether to launch Hugs or GHCi by running
 
     M-x customize-variable haskell-program-name
