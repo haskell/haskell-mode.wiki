@@ -2,6 +2,12 @@ The most straight-forward way to get setup with Interactive Mode is to
 bind the right keybindings and set some customizations. This page
 contains a good base setup.
 
+To enable the minor mode which activates keybindings associated with interactive mode, use:
+
+``` lisp
+(add-hook 'haskell-mode-hook 'interactive-haskell-mode)
+```
+
 ### Customizations
 
 This enables some handy and benign features.
