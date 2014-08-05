@@ -18,7 +18,7 @@ to rebase onto it to check whether your work is out of date.
     $ git commit -a -m "My topic done."
     $ git pull haskell master
     $ git checkout my-topic-branch
-    $ git rebase master -i
+    $ git rebase master
     
 If there are any conflicts, resolve them. Push changes to your Github
 fork:
