@@ -26,7 +26,7 @@ the Github repository:
 You have to build the file `haskell-mode-autoloads.el`:
 
     $ cd haskell-mode
-    $ make
+    $ make EMACS=/path/to/your/emacs
 
 Then in your `.emacs` or your `init.el` file, whichever you prefer,
 you should enter:
