@@ -1,6 +1,6 @@
 Put `:set +c` in your `.ghci` or run it in the REPL. Then use these keybindings:
 
-``` haskell
+``` lisp
 (define-key interactive-haskell-mode-map (kbd "M-.") 'haskell-mode-goto-loc)
 (define-key interactive-haskell-mode-map (kbd "C-c C-t") 'haskell-mode-show-type-at)
 ```
