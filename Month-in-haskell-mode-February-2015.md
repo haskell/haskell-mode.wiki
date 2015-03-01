@@ -1,6 +1,6 @@
 Welcome haskell-mode users,
 
-haskell-mode received a slight uptick in contributions recently. I
+haskell-mode received a slight up tick in contributions recently. I
 took the opportunity to summarize developments that have happened
 during last month, that is February 2015.
 
@@ -71,7 +71,7 @@ m00nlight
 
 ## Contributing
 
-haskell-mode needs valunteers like any other open source project.
+haskell-mode needs volunteers like any other open source project.
 For more information see:
 
 https://github.com/haskell/haskell-mode/blob/master/CONTRIBUTING.md
