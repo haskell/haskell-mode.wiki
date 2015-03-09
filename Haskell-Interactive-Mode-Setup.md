@@ -5,6 +5,8 @@ contains a good base setup.
 To enable the minor mode which activates keybindings associated with interactive mode, use:
 
 ``` lisp
+(require 'haskell-interactive-mode)
+(require 'haskell-process)
 (add-hook 'haskell-mode-hook 'interactive-haskell-mode)
 ```
 
