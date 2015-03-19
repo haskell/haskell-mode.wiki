@@ -170,4 +170,4 @@ If the process fails and nothing unusual is in the process log, the following co
 
     M-: (haskell-process)
 
-The output can be copied form the `*Messages` buffer.
+The output can be copied form the `*Messages*` buffer.
