@@ -165,3 +165,9 @@ Alternatively, you can just restart the process:
 You can also switch to the buffer `*haskell-process-log*`, which can
 be enabled and disabled with the customization variable
 `haskell-process-log`, to see what the cause of your troubles are.
+
+If the process fails and nothing unusual is in the process log, the following command can dump the `haskell-process` state:
+
+    M-: (haskell-process)
+
+The output can be copied form the `*Messages` buffer.
