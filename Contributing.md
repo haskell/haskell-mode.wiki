@@ -1,3 +1,5 @@
+(For a list of ideas from small to big to hack on jump to [[Ideas]])
+
 If you intend on submitting a pull request, whichever branch you
 choose to submit a pull request on, please ensure that it is properly
 rebased against master. This will ensure that the merge is clean and
