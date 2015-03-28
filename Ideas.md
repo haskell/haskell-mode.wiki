@@ -4,6 +4,12 @@
 
 Some of these descriptions are more specific, some more vague. Treat it as a source of inspiration. For a better specified task list see [`nice-task` label in github issues](https://github.com/haskell/haskell-mode/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Anice-task).
 
+**beginning-of-defun, end-of-defun:** currently those are defined in `haskell-decl-scan-mode`. Task: move those to `haskell-mode`.
+
+**minor modes on/off:** There are plenty of minor modes defined here. Some of those have broken enable/disable logic. Task: fix it.
+
+**document hooks in modes:** Some Emacsen (Aquamacs) just refuse to show documentation for `-hook` variables. Task: Move such documentation to mode description.
+
 **haskell-doc.el cleanup:**
 `haskell-doc.el` uses Info markers inside code. This is currently unused as we lost ability to automatically extract what is in there. Task: manually go over this file, copy what is useful to `haskell-mode.texi`, remove markers.
 
