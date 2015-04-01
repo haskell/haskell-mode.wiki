@@ -153,9 +153,7 @@ m00nlight
 ### Contributing
 
 haskell-mode needs volunteers like any other open source project.
-For more information see:
-
-https://github.com/haskell/haskell-mode/blob/master/CONTRIBUTING.md
+For more information see [[Contributing]].
 
 Also drop by our IRC channel: #haskell-emacs at irc.freenode.net.
 
