@@ -41,6 +41,8 @@ https://github.com/haskell/haskell-mode/graphs/contributors
 
 Current status is 78/100.
 
+Keep your eye on [[Contributing]] page for further information.
+
 ### Closed issues
 - How to set C-c C-k to check kind? [#210](https://github.com/haskell/haskell-mode/issues/210)
 - improve documentation for the haskell-process-type defcustom [#239](https://github.com/haskell/haskell-mode/issues/239)
