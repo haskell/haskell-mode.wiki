@@ -20,7 +20,7 @@ of a test suite. That should enable us to react to bug reports and
 feature requests in a reasonable time. We encourage everybody to check
 out haskell-indentation:
 
-   (add-hook 'haskell-mode-hook 'haskell-indentation)
+    (add-hook 'haskell-mode-hook 'haskell-indentation)
 
 Meanwhile github issue list was cleaned up letting us have better
 overview about status of haskell-mode project. Note though that the
