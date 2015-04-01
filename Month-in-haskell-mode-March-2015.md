@@ -1,10 +1,8 @@
 Welcome haskell-mode users,
 
-haskell-mode received a slight uptick in contributions recently. I
-took the opportunity to summarize developments that have happened
-during last month, that is March 2015.
+haskell-mode development is progressing forward. This document summarizes last month, that is March 2015.
 
-Current issue is available online [March 2015](https://github.com/haskell/haskell-mode/wiki/Month-in-haskell-mode-February-2015). For previous issue see [February 2015](https://github.com/haskell/haskell-mode/wiki/Month-in-haskell-mode-February-2015).
+This document is available online [March 2015](https://github.com/haskell/haskell-mode/wiki/Month-in-haskell-mode-February-2015). For previous issue see [February 2015](https://github.com/haskell/haskell-mode/wiki/Month-in-haskell-mode-February-2015).
 
 ### What is haskell-mode?
 
