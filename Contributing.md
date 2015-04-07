@@ -1,8 +1,8 @@
-(For a list of ideas from small to big to hack on jump to [[Ideas]])
+(For a list of ideas from small to big to hack on, jump to [[Ideas]])
 
-We are very open and accepting so you may just try to throw code at us and then we can work out details together!
+We are very open and accepting, so you may just try to throw code at us and then we can work out details together!
 
-Having said that we generally try to follow the ["Fork & pull" Github model](https://help.github.com/articles/using-pull-requests/). In steps that would be:
+Having said that, we generally try to follow the ["Fork & pull" Github model](https://help.github.com/articles/using-pull-requests/). In steps that would be:
 
 1. Fork github.com/haskell/haskell-mode.
 2. Clone the repo locally:
