@@ -1,39 +1,60 @@
 (For a list of ideas from small to big to hack on jump to [[Ideas]])
 
-If you intend on submitting a pull request, whichever branch you
-choose to submit a pull request on, please ensure that it is properly
-rebased against master. This will ensure that the merge is clean and
-that you have checked that your contribution still works against the
-recent master. A typical workflow might be:
+We are very open and accepting so you may just try to throw code at us and then we can work out details together!
 
-Have a remote setup that we can pull proper changes from:
+Having said that we generally try to follow the ["Fork & pull" Github model](https://help.github.com/articles/using-pull-requests/). In steps that would be:
 
-    $ git remote add haskell git://github.com/haskell/haskell-mode.git
+1. Fork github.com/haskell/haskell-mode.
+2. Clone the repo locally:
 
-Start our topic branch:
+        git clone git@github.com/xxx/haskell-mode
 
-    $ git branch my-topic-branch
+where `xxx` is your account at github.com.
 
-Hack hack hack! Once changes committed (c.f. [github commit message format](https://github.com/blog/926-shiny-new-commit-styles)), run git pull on master and try
-to rebase onto it to check whether your work is out of date.
+3. Make the fixes.
+4. Make a branch:
 
-    $ git commit -a -m "My topic done"
-    $ git pull haskell master
-    $ git checkout my-topic-branch
-    $ git rebase master
-    
-If there are any conflicts, resolve them. Push changes to your Github
-fork:
+```
+git checkout -b pr-foobar-improvements
+```
 
-    $ git push origin my-topic-branch
+5. Commit:
 
-Make a pull request on Github for my-topic-branch. Pull request gets
-merged in. Pull from the official Github remote:
+```
+git commit -a -m "Super important foobar improvements"
+```
 
-    $ git pull haskell master
+6. Push to your repo at github. `git push`
+7. Create a pull request by logging into github.com and clicking some green buttons.
 
-Delete your topic branch:
+So far so good. Pull request is there, it might require some polishing
 
-    $ git branch -D my-topic-branch
-    
-I'm all done!
+10. Add upstream remote:
+
+```
+git remote add haskell git://github.com/haskell/haskell-mode.git
+```
+
+11. Rebase on top of current master in upstream repo:
+
+```
+git fetch haskell
+git rebase haskell/master
+```
+
+12. Pushing updated commits:
+
+```
+git push origin +pr-foobar-improvements
+```
+
+Note that it is ok to update commits until they are merged into master. After that point they are permanent history and should never ever change.
+
+20. Delete your branch:
+
+```
+git push origin :pr-foobar-improvements
+git fetch --prune
+```
+
+Have fun!
