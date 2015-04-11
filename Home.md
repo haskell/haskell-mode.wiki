@@ -6,7 +6,6 @@ interactive evaluation.
 
 ### Manual
 
-* [[Installation]]
 * Display
   * [[Syntax highlighting]]
   * [[Speedbar]]
