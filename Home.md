@@ -7,7 +7,7 @@ Fast links
 - [[Month in haskell mode]]
 - [[Contributing]] and [[Ideas]]
 - Current [[Project focus]]
-- [[Core Team responsibilities]]
+- [[Core Team responsibilities]] and [[Pull request checklist]]
 
 
 [All wiki pages →](wiki/_pages)
