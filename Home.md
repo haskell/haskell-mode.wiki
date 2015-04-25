@@ -2,6 +2,14 @@ This is a package for developing Haskell in Emacs. It features a wide
 a range of tooling, from basic editing to building packages and
 interactive evaluation.
 
+Fast links
+
+- [[Month in haskell mode]]
+- [[Contributing]] and [[Ideas]]
+- Current [[Project focus]]
+- [[Core Team responsibilities]]
+
+
 [All wiki pages →](wiki/_pages)
 
 ### Manual
