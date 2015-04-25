@@ -1,8 +1,10 @@
 ## Pull request checklist
 
-It is a responsibility of [[Core Team]] to go through this checklist before merging a pull request. Especially it is NOT expected that people creating pull request should know of its existence all by themselves. We are grateful for their pull requests and we are resolved to help them improving until the pull request can be merged.
+[[Core Team]] is responsible to go through this **checklist before merging** a pull request.
 
-**Important**: It is a discretion of [[Core Team]] to forgo some of items on this list provided it better serves current [[Project focus]]. Symmetrically it might be beneficial to require some additional requirements on case by case basis.
+Note that we especially do NOT expected first time contributors to know about this checklist upfront. We are grateful for their pull requests and we are resolved to help them with their pull request by politely pointing out specific items to fix.
+
+**Important**: It is a discretion of [[Core Team]] to forgo some of items on this list provided it better serves current [[Project focus]]. Symmetrically it might be beneficial to impose additional requirements on case by case basis.
 
 1. Code quality
   1. Indentation and style mimics surrounding code (does not stand out)
