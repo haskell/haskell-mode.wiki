@@ -8,9 +8,10 @@
 
    ```sh
    git fetch haskell pull/9999/merge:pr-9999
+   git checkout pr-9999
    ```
 
-   where 9999 is pull request number.
+   where `9999` is the pull request number and `haskell` is the origin of `github.com/haskell/haskell-mode`.
 6. See if functionality works as advertised.
 7. Check if TravisCI is green for this branch.
 8. Click the `Merge branch` green button.
