@@ -1,0 +1,24 @@
+## Pull request checklist
+
+It is a responsibility of [[Core Team]] to go through this checklist before merging a pull request. Especially it is NOT expected that people creating pull request should know of its existence all by themselves. We are grateful for their pull requests and we are resolved to help them improving until the pull request can be merged.
+
+**Important**: It is a discretion of [[Core Team]] to forgo some of items on this list provided it better serves current [[Project focus]]. Symmetrically it might be beneficial to require some additional requirements on case by case basis.
+
+1. Code quality
+  1. Indentation and style mimics surrounding code (does not stand out)
+  2. Style and semantics follows Emacs Lisp practice
+  3. New functionality is reflected in unit test cases (as separate commits)
+2. Pull request structure
+  1. Commit messages roughly follow [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+  2. Commits are split in semantic parts, one commit per semantic change
+  3. Fixup commits are squashed properly
+3. Documentation quality
+  1. There is a sensible docstring for everything and reflects current semantics
+  2. `defcustom`s docstring references functions where it is used
+  3. `defun`s docstring references related functions and `defcustom`s it depends on
+4. Process quality
+  1. [TravisCI](https://travis-ci.org/haskell/haskell-mode) has run and is green
+  2. Pull request is cleanly rebased over current master branch
+5. Project scope and focus
+  1. Code will not be a maintenance burden on Haskell Mode community
+  2. Code falls into project scope (decided on case by case basis by [[Core Team]])
