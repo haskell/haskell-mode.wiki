@@ -4,9 +4,9 @@ interactive evaluation.
 
 Fast links
 
-- [[Month in haskell mode]]
-- [[Contributing]] and [[Ideas]]
-- Current [[Project focus]]
+- [[Month in haskell mode]] to know what happened during last full month
+- [[Contributing]] and [[Ideas]] give advice how to start helping out
+- Current [[Project focus]] to understand choices we make
 - [[Core Team]] responsibilities and [[Pull request checklist]]
 
 
