@@ -27,9 +27,9 @@ overview about status of haskell-mode project. Note though that the
 report below includes many old issues that got closed recently so not
 everything on this list a new development.
 
-### Project next target
+### Current project focus
 
-Current project focus is lowering the entry barrier for new users,
+Current [[Project focus]] is lowering the entry barrier for new users,
 new issue reporters and first time contributors.
 
 Goal: 100 haskell-mode contributors.
