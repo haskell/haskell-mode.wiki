@@ -1,5 +1,7 @@
 ## Pull request checklist
 
+Related page [[How to merge]].
+
 [[Core Team]] is responsible to go through this **checklist before merging** a pull request.
 
 Note that we especially do NOT expected first time contributors to know about this checklist upfront. We are grateful for their pull requests and we are resolved to help them with their pull request by politely pointing out specific items to fix.
