@@ -10,6 +10,7 @@ A 'contributor' is measured according to github stats at [contributors page](htt
 
 * 2015-04-02 status: **78/100**.
 * 2015-04-25 status: **84/100**.
+* 2015-05-01 status: **86/100**.
 
 ## Past project focuses
 
