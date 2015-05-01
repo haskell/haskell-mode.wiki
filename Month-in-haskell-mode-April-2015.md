@@ -1,6 +1,6 @@
 Welcome Haskell Mode users,
 
-Haskell Mode continues to receive conributions, improvements,
+Haskell Mode continues to receive contributions, improvements,
 compatibility fixes and new features.  This article summarizes
 developments that have happened during last month, that is April 2015.
 
@@ -17,7 +17,7 @@ https://github.com/haskell/haskell-mode.
 
 There was no a single most interesting development this time as we
 continued to improve quality of Haskell Mode in multiple places. Areas
-that received attention include font locking, unicode symbols,
+that received attention include font locking, Unicode symbols,
 interactive mode, cabal integration, presentation mode and even a
 Windows compatibility fix.
 
