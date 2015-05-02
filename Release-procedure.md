@@ -1,4 +1,4 @@
-1. Select a version of the form XX.YY.
+1. Select a version of the form `XX.YY`.
 2. Branch a branch in git
    ```
    git checkout -b branch-XX.YY
