@@ -1,1 +1,1 @@
-<img src="https://github.com/gracjan/haskell-mode/blob/master/images/haskell-mode-128x128.png">
+<img src="https://github.com/gracjan/haskell-mode/blob/master/images/haskell-mode-64x64.png">
