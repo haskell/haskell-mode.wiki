@@ -29,7 +29,7 @@ the PATH inside Emacs by adding something like this to your
     )
 
 Or if you have `~/.cabal/bin` in your shell's `PATH` variable, try
-using the `exec-path-from-shell` package (available on Marmalade and
-Melpa); if you install it via Emacs' package interface you can just
+using the `exec-path-from-shell` package (available on Melpa); if you
+install it via Emacs' package interface you can just
 add `(exec-path-from-shell-initialize)` to your `~/.emacs` (otherwise
 you'll also need to load the package).
