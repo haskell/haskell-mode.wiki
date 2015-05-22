@@ -20,9 +20,8 @@ the layout rule published in the Journal of Functional Programming 8.5
 
 * **haskell-indentation**: Improved variation of
 turn-on-haskell-indent indentation mode. Rebinds `<RET>` and `<DEL>`,
-so that indentations can be set and deleted as if they were real tabs. 
-Its source can be browsed
-[here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
+so that indentations can be set and deleted as if they were real tabs.  This indentation mode provides ability to render indent stops as `_` overlays by customizing option `haskell-indentation-show-indentations`, also there is option `haskell-indentation-show-indentations-after-eol`.  However, in most cases occurs overlay clashing with other modes, that why both options are disabled by default.
+Source of `haskell-indentaion` can be browsed [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
 
 To enable one of these three mutually exclusive indentation schemes,
 you just need call one (and only one!) of the `turn-on-*` commands
