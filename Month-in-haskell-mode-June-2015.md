@@ -18,6 +18,8 @@ options, languages, module names and Haskell indentifiers, all of this
 in a async way that will not hang Emacs. Note that this functionality is 
 a part of interactive-haskell-mode.
 
+![](https://raw.githubusercontent.com/haskell/haskell-mode/gh-pages/images/company-mode-language-pragma.gif)
+
 ## Current project focus
 
 Current [project focus](https://github.com/haskell/haskell-mode/wiki/Project-focus)
