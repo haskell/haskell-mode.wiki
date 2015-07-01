@@ -15,7 +15,8 @@ https://github.com/haskell/haskell-mode.
 
 Highlight of last month was completion support for pragmas, GHC
 options, languages, module names and Haskell indentifiers, all of this
-in a async way that will not hang Emacs.
+in a async way that will not hang Emacs. Note that this functionality is 
+part of interactive-haskell-mode.
 
 ## Current project focus
 
