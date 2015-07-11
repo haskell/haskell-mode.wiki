@@ -1,4 +1,4 @@
-An experimental feature is use of the w3m browser to browser Haddock
+An experimental feature is use of the w3m browser to browse Haddock
 docs inside Emacs.
 
 ### Get w3m
