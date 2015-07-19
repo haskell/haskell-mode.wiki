@@ -152,6 +152,26 @@ To cancel a running REPL command, run the following:
 
 Run `C-c C-k` to clear the REPL.
 
+
+### Trick: Put Interactive REPL in Separate Frame
+The following ```create-haskell-interactive-frame``` is a quick hack to move the repl to a separate frame, for those that want a more predictable layout of windows in Emacs.
+
+```elisp 
+(defun create-unfocused-frame ()
+  (let*
+    ((prv (window-frame))
+     (created (make-frame)))
+    (select-frame-set-input-focus prv) created))
+
+(defun create-haskell-interactive-frame ()
+  (interactive)
+  (haskell-interactive-bring)
+  (create-unfocused-frame)
+  (delete-window))
+
+```
+
+
 ### Troubleshooting
 
 If the REPL ever goes funny, you can clear the command queue via:
