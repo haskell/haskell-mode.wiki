@@ -93,23 +93,6 @@ See also
 See also
  [[architecture|Haskell Interactive Mode Architecture#repl-interaction]].
 
-### Trick: Put Interactive REPL in Separate Frame
-The following ```create-haskell-interactive-frame``` is a quick hack to move the repl to a separate frame, for those that want a more predictable layout of windows in Emacs.
-
-```elisp 
-(defun create-unfocused-frame ()
-  (let*
-    ((prv (window-frame))
-     (created (make-frame)))
-    (select-frame-set-input-focus prv) created))
-
-(defun create-haskell-interactive-frame ()
-  (interactive)
-  (haskell-interactive-bring)
-  (create-unfocused-frame)
-  (delete-window))
-
-```
 
 ### All done!
 
