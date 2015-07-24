@@ -12,7 +12,9 @@ A 'contributor' is measured according to github stats at [contributors page](htt
 * 2015-04-25 status: **84/100**.
 * 2015-05-01 status: **86/100**.
 * 2015-05-19 status: **89/100**.
+* 2015-07-23 status: **100/100**.
 
 ## Past project focuses
 
 (Move here when achieved)
+* 100 haskell-mode contributors.
