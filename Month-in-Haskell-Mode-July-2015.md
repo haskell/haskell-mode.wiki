@@ -91,9 +91,9 @@ Justin Wood,
 Kosyrev Serge,
 Moritz Kiefer,
 Moritz Ulrich,
-Syohei YOSHIDA,
+Syohei Yoshida,
 Vincent Bernat,
-vlatkoB
+Vlatko Basic
 
 ## Contributing
 
