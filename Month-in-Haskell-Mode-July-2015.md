@@ -18,12 +18,12 @@ relating to cabal handling were fixed. 'forward-sexp' takes into
 account structure of Haskell identifiers. Running a project does not
 ask so many questions anymore.
 
-## Current project focus
+## Reached project focus
 
 I'm please to announce that we have reached our project goal of 100
 contributors! Thanks to everyone that submitted a pull request!
 
-Current status is 100/100! Yey!
+Reached status is 100/100! Yey!
 
 We will of course continue to lower the entry barrier for new users,
 new issue reporters and first time contributors. Haskell Mode is sure
@@ -35,7 +35,7 @@ tasks that have the field cleared for them, questions already sorted
 out and detailed information how to get them done. So you can just
 sit, search for 'well-defined-task' label and enjoy the coding!
 
-Coming project focus
+## New project focus
 
 Get 50 'well-defined-tasks' done as by the metric:
 
