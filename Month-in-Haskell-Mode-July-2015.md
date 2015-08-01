@@ -48,7 +48,7 @@ Current [project focus](https://github.com/haskell/haskell-mode/wiki/Project-foc
 ## Closed issues in June
 - Stylish haskell doesn't work in haskell-mode any more [#116](https://github.com/haskell/haskell-mode/issues/116)
 - forward-sexp works poorly with operator names [#648](https://github.com/haskell/haskell-mode/issues/648)
-- Why does `haskell-interactive-bring' call `delete-other-windows'? [#710](https://github.com/haskell/haskell-mode/issues/710)
+- Why does `haskell-interactive-bring` call `delete-other-windows`? [#710](https://github.com/haskell/haskell-mode/issues/710)
 - haskell-indentation-mode layout tops braces [#712](https://github.com/haskell/haskell-mode/issues/712)
 - Move haskell-utils-* from haskell-commands.el to utils package if possible, rename otherwise [#728](https://github.com/haskell/haskell-mode/issues/728)
 - Automatically create process when opening haskell files [#729](https://github.com/haskell/haskell-mode/issues/729)
@@ -62,7 +62,7 @@ Current [project focus](https://github.com/haskell/haskell-mode/wiki/Project-foc
 - Error on "C-c C-l" [#784](https://github.com/haskell/haskell-mode/issues/784)
 
 ## Merged pull requests in June
-- `haskell-interactive-bring': Use `pop-to-buffer'. [#743](https://github.com/haskell/haskell-mode/pull/743)
+- `haskell-interactive-bring`: Use `pop-to-buffer`. [#743](https://github.com/haskell/haskell-mode/pull/743)
 - Add support for interaction with stack ghci. [#746](https://github.com/haskell/haskell-mode/pull/746)
 - Fix regex for package version detection [#750](https://github.com/haskell/haskell-mode/pull/750)
 - Fix docstring position [#751](https://github.com/haskell/haskell-mode/pull/751)
