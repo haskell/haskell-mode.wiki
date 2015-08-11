@@ -1,6 +1,6 @@
 All commands in [[Haskell Interactive Mode]] work within a
 session. Consider it like a “project” or a “solution” in popular
-IDEs. It racks the root of your project and an associated process and
+IDEs. It tracks the root of your project and an associated process and
 REPL.
 
 Make sure you have [[setup your keybindings|Haskell Interactive Mode Setup]].
