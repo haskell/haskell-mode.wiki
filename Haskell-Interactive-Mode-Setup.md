@@ -66,6 +66,7 @@ want. By default it is `ghci`. There is a variety now:
 * cabal-repl
 * cabal-dev
 * cabal-ghci
+* stack-ghci
 
 If you are unsure, you can use `ghci`. If you're using a more modern
 Cabal, you can use `cabal-repl`, which will launch `cabal repl` to run
