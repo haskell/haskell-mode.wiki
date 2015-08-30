@@ -8,6 +8,8 @@ Fast links
 - [[Contributing]] and [[Ideas]] give advice how to start helping out
 - Current [[Project focus]] to understand choices we make
 - [[Core Team]] responsibilities and [[Pull request checklist]]
+- [[Discussing]] Haskell Mode project
+- Meaning of [[Labels]] used on issues
 
 
 [All wiki pages →](wiki/_pages)
