@@ -6,6 +6,7 @@ Fast links
 
 - [[Month in haskell mode]] to know what happened during last full month
 - [[Contributing]] gives advice how to start helping out
+- [[Writing tests]] is important
 - Current [[Project focus]] to understand choices we make
 - [[Core Team]] responsibilities and [[Pull request checklist]]
 - [[Discussing]] Haskell Mode project
