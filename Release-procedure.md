@@ -12,7 +12,7 @@
    ```
    git commit -a -m "Update version info XX.YY"
    ```
-4. Tag the new version:
+4. Tag the new version (use annotated tag):
 
    ```
    git tag -a vXX.YY
