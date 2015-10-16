@@ -9,6 +9,7 @@ Goal: **50 'well-defined-tasks' done**.
 A 'well-defined-task' is a github issue with detailed information how to get it done, with all necessary questions sorted out and field cleared from any obstacles. Label 'well-defined-task' is used to mark such tasks. 'Done' can be tracked [under this github search filter](https://github.com/haskell/haskell-mode/issues?q=is%3Aissue+label%3Awell-defined-task+is%3Aclosed).
 
 * 2015-08-01 status: **7/50**.
+* 2015-10-16 status: **11/50**.
 
 ## Past project focuses
 
