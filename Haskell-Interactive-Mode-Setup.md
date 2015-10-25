@@ -59,8 +59,14 @@ have in cabal-mode, too:
 
 ### GHCi process type
 
-***Important***: You will want to choose the kind of GHCi process you
-want. By default it is `ghci`. There is a variety now:
+By default `haskell-process-type` is set to `auto`. It is smart enough to pick the right type based on your project structure and installed tools, but in case something goes funky or you want to explicitly set the process type and ignore the inferred type, you can customize this setting by running `M-x customize-variable RET haskell-process-type RET`, or by setting the code:
+
+``` lisp
+(custom-set-variables
+  '(haskell-process-type 'cabal-repl))
+```
+
+Here is a list of available process types:
 
 * ghci
 * cabal-repl
@@ -68,18 +74,7 @@ want. By default it is `ghci`. There is a variety now:
 * cabal-ghci
 * stack-ghci
 
-If you are unsure, you can use `ghci`. If you're using a more modern
-Cabal, you can use `cabal-repl`, which will launch `cabal repl` to run
-the GHCi process. This is a handy way to get all your settings
-properly setup in your GHCi.
-
-Customize this setting by running `M-x customize-variable
-haskell-process-type RET`, or by setting the code:
-
-``` lisp
-(custom-set-variables
-  '(haskell-process-type 'cabal-repl))
-```
+Please, check the documentation for `haskell-process-type` to see how the real type is guessed, when it's set to `auto`.
 
 ### Troubleshooting
 
