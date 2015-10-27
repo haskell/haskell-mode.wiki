@@ -1,6 +1,6 @@
-A *complete functionality* has all the necessary components to be used directly by Haskell Mode users. It also has required support so that Haskell Mode community can support that functionality for prolonged periods of time.
+A **complete functionality** has all the necessary components to be used directly by Haskell Mode users. It also has required support so that Haskell Mode community can support that functionality for prolonged periods of time.
 
-A *complete functionality* satisfies the following checklist:
+A **complete functionality** satisfies the following checklist:
 
 1. functionality is available via a **defined keybinding**
 2. functionality is available via a **menu option**
