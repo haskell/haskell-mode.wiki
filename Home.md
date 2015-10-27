@@ -11,6 +11,7 @@ Fast links
 - [[Core Team]] responsibilities and [[Pull request checklist]]
 - [[Discussing]] Haskell Mode project
 - Meaning of [[Labels]] used on issues
+- Haskell Mode tries to deliver [[Complete features]]
 
 
 [All wiki pages →](wiki/_pages)
