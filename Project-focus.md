@@ -10,6 +10,7 @@ A 'well-defined-task' is a github issue with detailed information how to get it 
 
 * 2015-08-01 status: **7/50**.
 * 2015-10-16 status: **11/50**.
+* 2015-10-30 sttatus: **13/50**.
 
 ## Past project focuses
 
