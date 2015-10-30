@@ -1,4 +1,3 @@
-## Project focus
 
 Project focus was set on 2015-08-01.
 
