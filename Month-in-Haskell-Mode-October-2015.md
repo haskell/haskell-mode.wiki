@@ -1,6 +1,6 @@
 Welcome Haskell Mode users,
 
-Haskell Mode progress report for October 2015.
+Haskell Mode progress report for October 2015. Click [here for reddit discussion](https://www.reddit.com/r/haskell/comments/3r26px/month_in_haskell_mode_october_2015/).
 
 For previous issue see [September 2015](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-September-2015).
 
