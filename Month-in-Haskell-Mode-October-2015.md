@@ -13,8 +13,8 @@ https://github.com/haskell/haskell-mode.
 
 ### Important developments
 
-In Oktober haskell-indentation received a lot of fixes and
-contributions lifting it on a complete new level of
+Functionality provided by haskell-indentation received a lot of fixes and
+contributions lifting it to a complete new level of
 quality. haskell-indentation is now a default indentation mode enabled
 when haskell-mode itself is enabled.
 
