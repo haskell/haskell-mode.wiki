@@ -1,6 +1,7 @@
 
 Archive
 
+- [[Month in Haskell Mode November 2015]]
 - [[Month in Haskell Mode October 2015]]
 - [[Month in Haskell Mode September 2015]]
 - [[Month in Haskell Mode August 2015]]
