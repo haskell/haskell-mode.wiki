@@ -1,8 +1,6 @@
-Welcome Haskell IDE Engine users,
+Welcome Haskell IDE Engine (future) users,
 
 Haskell IDE Engine progress report for November 2015.
-
-First release ever.
 
 ### What is Haskell IDE Engine?
 
