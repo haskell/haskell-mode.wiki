@@ -4,6 +4,8 @@ Haskell Mode progress report for November 2015.
 
 For previous issue see [October 2015](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-October-2015).
 
+Go to [Reddit discussion](https://www.reddit.com/r/haskell/comments/3uz7jl/month_in_haskell_mode_november_2015/).
+
 ### What is Haskell Mode?
 
 Haskell Mode is an umbrella project for multiple Emacs tools for
