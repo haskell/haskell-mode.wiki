@@ -42,6 +42,10 @@ user interface or by adding one of the following three lines to your
 
 Now you can use the `TAB` key to indent code.
 
+#### Indentation with tabs, not spaces
+
+Some projects require indenting code with tabs and forbid indenting it with spaces.  For hacking on such projects, check out [haskell-tab-indent-mode](https://spwhitton.name/tech/code/haskell-tab-indent/).
+
 ### Block-based indentation
 
 By inserting the key bindings for C-, and C-. (these bindings are
