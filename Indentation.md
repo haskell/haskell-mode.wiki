@@ -1,13 +1,12 @@
 ### Basic indentation
 
-Haskell mode includes three different indentation minor modes with
+Haskell mode includes two different indentation minor modes with
 different trade-offs:
 
-* **haskell-simple-indent**: A very simple indentation scheme; In this
-scheme, `<TAB>` will now move the cursor to the next indent point in
-the previous non-blank line. An indent point is a non-whitespace
-character following whitespace. Its source can be browsed
-[here](https://github.com/haskell/haskell-mode/blob/master/haskell-simple-indent.el).
+* **haskell-indentation (default)**: Improved variation of
+`turn-on-haskell-indent` indentation mode. Rebinds `<RET>` and `<DEL>`,
+so that indentations can be set and deleted as if they were real tabs.  This indentation mode provides ability to render indent stops as `_` overlays by customizing option `haskell-indentation-show-indentations`, also there is option `haskell-indentation-show-indentations-after-eol`.  However, in most cases occurs overlay clashing with other modes, that why both options are disabled by default.
+Source of `haskell-indentation` can be browsed [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
 
 * **haskell-indent**: Intelligent semi-automatic indentation for
 Haskell's layout rule. The basic idea is to have `<TAB>` cycle through
@@ -18,26 +17,11 @@ the layout rule published in the Journal of Functional Programming 8.5
 (1998). Its source can be browsed
 [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indent.el).
 
-* **haskell-indentation**: Improved variation of
-turn-on-haskell-indent indentation mode. Rebinds `<RET>` and `<DEL>`,
-so that indentations can be set and deleted as if they were real tabs.  This indentation mode provides ability to render indent stops as `_` overlays by customizing option `haskell-indentation-show-indentations`, also there is option `haskell-indentation-show-indentations-after-eol`.  However, in most cases occurs overlay clashing with other modes, that why both options are disabled by default.
-Source of `haskell-indentation` can be browsed [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
-
-To enable one of these three mutually exclusive indentation schemes,
-you just need call one (and only one!) of the `turn-on-*` commands
-while in the buffer you want the indentation scheme to be activated
-for.
-
-The recommended way is to add one of `turn-on-*` commands to
-haskell-mode-hook. This can be done either by using `M-x
-customize-variable <RET> haskell-mode-hook` which provides a convenient
-user interface or by adding one of the following three lines to your
-`.emacs` file:
+If you prefer to use the old `haskell-indent` mode add a line enabling it to your
+`haskell-mode-hook` in your `.emacs` file:
 
 ``` lisp
-(add-hook 'haskell-mode-hook 'turn-on-haskell-simple-indent)
 (add-hook 'haskell-mode-hook 'turn-on-haskell-indent)
-(add-hook 'haskell-mode-hook 'turn-on-haskell-indentation)
 ```
 
 Now you can use the `TAB` key to indent code.
@@ -48,22 +32,8 @@ Some projects require indenting code with tabs and forbid indenting it with spac
 
 ### Block-based indentation
 
-By inserting the key bindings for C-, and C-. (these bindings are
-convenient on keyboard layouts where <,> and <.> are adjacent keys) as
-shown below you can interactively de/indent either the following
-nested block or, if a region is active while in Transient Mark Mode
-(see Disabled Transient Mark), de/indent the active region.
-
-By using a numeric prefix argument (see Prefix Command Arguments) you
-can modify the shift-amount; for instance, C-u C-, increases
-indentation by 4 characters at once.
-
-``` lisp
-(eval-after-load "haskell-mode"
-  '(progn
-     (define-key haskell-mode-map (kbd "C-,") 'haskell-move-nested-left)
-     (define-key haskell-mode-map (kbd "C-.") 'haskell-move-nested-right)))
-```
+`haskell-indentation` can move whole blocks to the left or to the right.
+Just mark a block and then use `TAB` or `S-TAB`.
 
 ### Using rectangular region commands
 
