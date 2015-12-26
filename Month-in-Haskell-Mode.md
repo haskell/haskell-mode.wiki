@@ -1,6 +1,7 @@
 
-Archive
+*Month in Haskell Mode* describes important developments during a calendar month.
 
+- [[Month in Haskell Mode December 2015]]
 - [[Month in Haskell Mode November 2015]]
 - [[Month in Haskell Mode October 2015]]
 - [[Month in Haskell Mode September 2015]]
