@@ -1,5 +1,3 @@
-(For a list of ideas from small to big to hack on, jump to [[Ideas]])
-
 We are very open and accepting, so you may just try to throw code at us and then we can work out details together!
 
 # Getting Started
