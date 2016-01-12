@@ -31,7 +31,7 @@ Notes about tests cases:
 - the `should` macro tries to explain what went wrong, **make extra sure that in case of test failure reported error message contains necessary information to proceed with fixing**
 - tests that are expected to fail are a worthwhile contribution
 
-*** Mocking and non-pure functionality
+### Mocking and non-pure functionality
 
 To test functionality that touches filesystem we use [`el-mock.el`](https://github.com/haskell/haskell-mode/blob/master/tests/compat/el-mock.el) to mock all the necessary details.
 
