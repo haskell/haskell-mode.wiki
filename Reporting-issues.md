@@ -1,4 +1,4 @@
-Haskell Mode values issue reports so do not hessitate to report any issues you may spot.
+Haskell Mode values issue reports so do not hesitate to report any issues you may spot.
 
 Issue report should follow general sense and github workflow. Give us enough information to replicate the problem so that we can investigate.
 
