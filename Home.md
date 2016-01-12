@@ -13,8 +13,6 @@ Fast links
 ### Manual
 
 * Display
-  * [[Syntax highlighting]]
-  * [[Speedbar]]
   * [[Browsing Haddocks]]
 * Editing
   * [[Indentation]]
