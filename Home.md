@@ -7,6 +7,7 @@ Fast links
 - [[Month in Haskell Mode]] to know what happened during last full month
 - [[Contributing]] gives advice how to start helping out
 - Current [[Project focus]] to understand choices we make
+- Happy users' [[Testimonials]]
 
 [All wiki pages →](wiki/_pages)
 
