@@ -2,6 +2,9 @@ This is a package for developing Haskell in Emacs. It features a wide
 a range of tooling, from basic editing to building packages and
 interactive evaluation.
 
+> I really like how organized this effort is.
+> -- [basdirks, 2015-10-03](https://www.reddit.com/r/haskell/comments/3n8ok9/month_in_haskell_mode_september_2015/cvmkjmu)
+
 Fast links
 
 - [[Month in Haskell Mode]] to know what happened during last full month
