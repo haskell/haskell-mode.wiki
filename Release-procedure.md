@@ -1,7 +1,9 @@
 1. Select a version of the form `XX.YY`.
 2. Branch a branch in git
+
    ```
-   git checkout -b branch-XX.YY
+   git fetch haskell
+   git checkout -b branch-XX.YY haskell/master
    ```
 3. Update version in relevant files on the branch:
    - `Makefile`
