@@ -17,7 +17,7 @@
 4. Tag the new version (use annotated tag):
 
    ```
-   git tag -a vXX.YY
+   git tag -a vXX.YY -m "Update version info XX.YY"
    ```
 5. Push to github creating a branch there:
 
