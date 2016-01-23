@@ -8,6 +8,7 @@
 - [[Month in Haskell Mode January 2016]]
 
 ### 2015
+- [[Haskell Mode 2015 retrospective]]
 - [[Month in Haskell Mode December 2015]]
 - [[Month in Haskell Mode November 2015]]
 - [[Month in Haskell Mode October 2015]]
