@@ -110,7 +110,7 @@ theirs either.
 But Haskell IDE Engine is taking off, which is the best news since,
 well, ever.
 
-In October 2015 haskell-indentation-mode because the default and
+In October 2015 haskell-indentation-mode became the default and
 official. All tutorials could finally skip the shameful 'select
 indentation mode' section. Haskell Mode was finally working out of the
 box!  We have also improved our development process by defining
