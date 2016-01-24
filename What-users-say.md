@@ -1,5 +1,7 @@
 What Haskell Mode users are saying:
 
+> Finally! :-) -- [bbatsov, 2016-01-23](https://github.com/haskell/haskell-mode/commit/24619e002e470403f718aa6d8d0f2c2e5550a241#commitcomment-15632908)
+
 > `haskell-indentation` has seen a lot of improvements recently and is quite pleasant to use.
 > -- [arybczak, 2016-01-16](https://github.com/haskell/haskell-mode/issues/1086#issue-127012553)
 
