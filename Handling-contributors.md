@@ -27,3 +27,14 @@ Haskell Mode would love to gain friends, that is returning contributors that kno
 1. Once per month go through list of recent (3 months) contributors. See if there is anybody that used to submit a pull request and then faded away.
 
 2. Use method from point 5 above.
+
+#### Contributor state diagram
+
+1. (When there is a pull request under review) Active.
+2. (When there is an issue assigned). Assigned.
+3. (When nothing was heard from a contributor for more than one month). Fading.
+4. (When nothing was heard from a contributor for more than six months). Dead.
+
+In Active state contact is related to pull request review. In Assigned contact is once per week. Fading is when issue is unassigned, contact is then after two months of silence and then last one six months after silence.
+
+Then we let them rest in peace :)
