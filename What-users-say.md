@@ -1,5 +1,8 @@
 What Haskell Mode users are saying:
 
+> Bravo! Although I am not a haskell user, it's fantastic to see this level of care and attention for an emacs major mode.
+> -- [hagus, 2016-01-23](https://www.reddit.com/r/emacs/comments/427han/xpost_rhaskell_haskell_mode_2015_retrospective/cz8o0pr)
+
 > Finally! :-) -- [bbatsov, 2016-01-23](https://github.com/haskell/haskell-mode/commit/24619e002e470403f718aa6d8d0f2c2e5550a241#commitcomment-15632908)
 
 > `haskell-indentation` has seen a lot of improvements recently and is quite pleasant to use.
