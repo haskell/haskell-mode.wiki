@@ -1,5 +1,8 @@
 What Haskell Mode users are saying:
 
+> try this awesome combo: stack + haskell-mode
+> -- [@yamafaktory, 2015-11-20](https://twitter.com/yamafaktory/status/667829903593574400)
+
 > \#haskell mode for #emacs is definitely the best programming experience I ever had. Enjoying it every day.
 > Thanks to all the contributors!
 > -- [adrienhaxaire, 2016-02-03](https://twitter.com/adrienhaxaire/status/694994022713147392)
