@@ -1,5 +1,9 @@
 What Haskell Mode users are saying:
 
+> \#haskell mode for #emacs is definitely the best programming experience I ever had. Enjoying it every day.
+> Thanks to all the contributors!
+> -- [adrienhaxaire, 2016-02-03](https://twitter.com/adrienhaxaire/status/694994022713147392)
+
 > Bravo! Although I am not a haskell user, it's fantastic to see this level of care and attention for an emacs major mode.
 > -- [hagus, 2016-01-23](https://www.reddit.com/r/emacs/comments/427han/xpost_rhaskell_haskell_mode_2015_retrospective/cz8o0pr)
 
