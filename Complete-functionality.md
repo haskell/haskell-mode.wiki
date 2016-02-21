@@ -4,7 +4,7 @@ A **complete functionality** satisfies the following checklist:
 
 1. functionality is available via a **defined keybinding**
 2. functionality is available via a **menu option**
-3. functionality is documented in **official manual**
+3. functionality is documented in the **official manual**
 4. functionality does not require additional elisp code from user
 5. functionality works reasonably well with **default settings**
 6. code implementing the functionality has enough **quality** to not be a burden on Haskell Community
