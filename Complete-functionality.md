@@ -15,7 +15,7 @@ A **complete functionality** satisfies the following checklist:
 11. functionality is **discoverable**
 12. functionality has **low cognitive burden**
 
-For more information see [Low cognitive burden and discoverability].
+For more information see [[Low cognitive burden and discoverability]].
 
 Transition period: currently haskell-mode has significant amount of code that does not satisfy many of the points above. Haskell Mode Community needs to decide if right decision for the overall being of the project is to improve the functionality or given limited amount of effort available to spend it is better to throw the towel and give up.
 
