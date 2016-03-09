@@ -20,25 +20,8 @@ Haskell Mode would love to gain friends, that is returning contributors that kno
 
    > @xxx: You have just solved XXX, this one looks similar. Can you help getting this done?
 
-7. If then answer is no (or no answer), don't push. If the answer is yes, assign the issue.
+7. If then answer is no (or no answer), don't push. If the answer is yes, then treat the issue as assigned. Sadly github does not allow assigning of issues to non-members.
 
-8. Ping about assigned issues once per week. Unassign if a couple of weeks go by and nothing happens. Write nice text:
+8. Ping about assigned issues once per week. Treat as stalled if a couple of weeks go by and nothing happens. Write a nice text:
 
-   > @xxx: I see do not have time to get this done this time. No worries, I'll unassign so that it is no blocked. You can get back to this issue when you have time.
-
-#### Handling old contributors
-
-1. Once per month go through list of recent (3 months) contributors. See if there is anybody that used to submit a pull request and then faded away.
-
-2. Use method from point 5 above.
-
-#### Contributor state diagram
-
-1. (When there is a pull request under review) Active.
-2. (When there is an issue assigned). Assigned.
-3. (When nothing was heard from a contributor for more than one month). Fading.
-4. (When nothing was heard from a contributor for more than six months). Dead.
-
-In Active state contact is related to pull request review. In Assigned contact is once per week. Fading is when issue is unassigned, contact is then after two months of silence and then last one six months after silence.
-
-Then we let them rest in peace :)
+   > @xxx: I see do not have time to get this done this time. No worries, somebody else might get this one fixed so that it is not blocked. Of course you can get back to this issue when you have time.
