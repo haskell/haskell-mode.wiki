@@ -67,14 +67,6 @@ killed rectangle.
 As with all Emacs modifier combos, you can type `C-x r C-h` to find out
 what keys are bound beginning with the `C-x r` prefix.
 
-### Do not use indent-region
-
-Using indent-region is generally a bad idea on Haskell code, because
-it would need to know which of the tab-cycle stops you wish to choose
-for each line. The innermost one is chosen in each case, which often
-results in unusable code. Moral: just don't use indent-region with
-haskell-mode.
-
 ### Aligning code
 
 Select a region you want to align text within, M-x align-regexp, and type a regexp representing the alignment delimiter.
