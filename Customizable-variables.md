@@ -6,3 +6,4 @@ Customizable variables are defined using `defcustom` in Emacs Lisp. Customizable
 4. **Users are reluctant to change the default**. Users rightfully expect the default to just work.
 5. **Users change the value when forced**. Users change value when default does not work. If it does not work then why is it the default?
 
+Overall we do not want to use customizable variables due to the cost outlined above. Avoid them at all cost.
