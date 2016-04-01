@@ -5,6 +5,7 @@
 > -- [mdorman, 2016-01-02](https://www.reddit.com/r/haskell/comments/3z063t/month_in_haskell_mode_december_2015/cyid3yk)
 
 ### 2016
+- [[Month in Haskell Mode March 2016]]
 - [[Month in Haskell Mode February 2016]]
 - [[Month in Haskell Mode January 2016]]
 
