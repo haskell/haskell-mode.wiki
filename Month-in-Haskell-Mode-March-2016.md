@@ -19,7 +19,7 @@ We have noticed that haskell-mode project on Github is steadily growing in popul
 
 So star us on Github, follow us on Twitter: [@HaskellMode](https://twitter.com/HaskellMode).
 
-### Issues closed in February
+### Issues closed in March
 - Implement REPL RET behaviour on previous prompts [#30](https://github.com/haskell/haskell-mode/issues/30)
 - Disable Indentation [#90](https://github.com/haskell/haskell-mode/issues/90)
 - Del/Backspace do not delete text selection in literate mode outside bird lines  [#379](https://github.com/haskell/haskell-mode/issues/379)
@@ -51,7 +51,7 @@ So star us on Github, follow us on Twitter: [@HaskellMode](https://twitter.com/H
 - Fix inferior-haskell-send-decl-post-filter [#1240](https://github.com/haskell/haskell-mode/issues/1240)
 - Error message when hitting space bar [#1242](https://github.com/haskell/haskell-mode/issues/1242)
 
-### Pull requests merged in February
+### Pull requests merged in March
 - Add haskell-interactive-copy-to-prompt. [#457](https://github.com/haskell/haskell-mode/pull/457)
 - Remove suggested imports completely [#1121](https://github.com/haskell/haskell-mode/pull/1121)
 - Stylish haskell after save [#1137](https://github.com/haskell/haskell-mode/pull/1137)
@@ -83,7 +83,7 @@ So star us on Github, follow us on Twitter: [@HaskellMode](https://twitter.com/H
 - Be more strict about quasi quoter names [#1239](https://github.com/haskell/haskell-mode/pull/1239)
 - Use plain syntax in inferior-haskell-send-decl-post-filter [#1241](https://github.com/haskell/haskell-mode/pull/1241)
 
-### Contributors active in February
+### Contributors active in March
 Arthur Fayzrakhmanov (Артур Файзрахманов),
 Artyom,
 Fice T,
