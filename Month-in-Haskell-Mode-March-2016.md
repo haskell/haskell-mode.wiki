@@ -1,9 +1,7 @@
 
 Welcome Haskell Mode users,
 
-Haskell Mode progress report for March 2016.
-
-For previous issue see [February 2016](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-February-2016).
+Haskell Mode progress report for March 2016. For previous issue see [February 2016](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-February-2016). [Reddit discussion](https://www.reddit.com/r/haskell/comments/4cx7hc/month_in_haskell_mode_march_2016/).
 
 ### What is Haskell Mode?
 
@@ -15,7 +13,7 @@ https://github.com/haskell/haskell-mode.
 
 ### Important developments
 
-We have notice that haskell-mode project on Github is steadily growing in popularity and that is clearly visible on historical growth graph:
+We have noticed that haskell-mode project on Github is steadily growing in popularity and that is clearly visible on historical growth graph:
 
 ![History of stars on github leading to the number 700](https://raw.githubusercontent.com/haskell/haskell-mode/master/images/star-history-700.png)
 
