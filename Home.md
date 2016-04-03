@@ -16,8 +16,6 @@ Fast links
 
 ### Manual
 
-* Editing
-  * [[Module templates]]
 * [[Interaction]]
   * [[Haskell Interactive Mode]]
     * [[Setup|Haskell Interactive Mode Setup]]
