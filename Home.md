@@ -17,12 +17,6 @@ Fast links
 ### Manual
 
 * Editing
-  * [[Indentation]]
-    * [[Basic indentation|Indentation#basic-indentation]]
-    * [[Block-based indentation|Indentation#block-based-indentation]]
-    * [[Using rectangular region commands|Indentation#using-rectangular-region-commands]]
-    * [[Do not use indent-region|Indentation#do-not-use-indent-region]]
-    * [[Aligning code|Indentation#aligning-code]]
   * [[Module templates]]
   * [[Autoformatting]]
 * [[Interaction]]
