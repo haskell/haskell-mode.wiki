@@ -7,6 +7,7 @@ interactive evaluation.
 
 Fast links
 
+- [Haskell Mode manual](http://haskell.github.io/haskell-mode/manual/latest/)
 - [[Month in Haskell Mode]] to know what happened during last full month
 - [[Contributing]] gives advice how to start helping out
 - Current [[Project focus]] to understand choices we make
@@ -14,7 +15,7 @@ Fast links
 
 [All wiki pages →](wiki/_pages)
 
-### Manual
+### Old manual (to be moved to official manual)
 
 * [[Interaction]]
   * [[Haskell Interactive Mode]]
