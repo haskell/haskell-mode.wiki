@@ -18,7 +18,6 @@ Fast links
 
 * Editing
   * [[Module templates]]
-  * [[Autoformatting]]
 * [[Interaction]]
   * [[Haskell Interactive Mode]]
     * [[Setup|Haskell Interactive Mode Setup]]
