@@ -131,12 +131,6 @@ expand further:
 
 Etc. Remember: this only works for instances of `Data.Data.Data`.
 
-### Auto-completion
-
-If you have GHC version 7.8 and above (or ghci-ng) you can use the
-`TAB` key to auto complete symbols. Underneath, it uses the
-`:complete` command which was added to GHC from 7.8 onwards.
-
 ### History
 
 A history is maintained for the duration of the REPL buffer. To go up
