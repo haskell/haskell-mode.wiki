@@ -40,7 +40,6 @@ Fast links
       * [[Type of expressions|Haskell Interactive Mode REPL#type-of-expressions]]
       * [[Printing mode|Haskell Interactive Mode REPL#printing-mode]]
       * [[Presentations|Haskell Interactive Mode REPL#presentations]]
-      * [[Auto-completion|Haskell Interactive Mode REPL#auto-completion]]
       * [[History|Haskell Interactive Mode REPL#history]]
       * [[Cancelling commands|Haskell Interactive Mode REPL#cancelling-commands]]
       * [[Clear the REPL|Haskell Interactive Mode REPL#clear-the-repl]]
