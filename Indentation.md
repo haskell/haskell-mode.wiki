@@ -1,39 +1,7 @@
-### Basic indentation
-
-Haskell mode includes two different indentation minor modes with
-different trade-offs:
-
-* **haskell-indentation (default)**: Improved variation of
-`turn-on-haskell-indent` indentation mode. Rebinds `<RET>` and `<DEL>`,
-so that indentations can be set and deleted as if they were real tabs.  This indentation mode provides ability to render indent stops as `_` overlays by customizing option `haskell-indentation-show-indentations`, also there is option `haskell-indentation-show-indentations-after-eol`.  However, in most cases occurs overlay clashing with other modes, that why both options are disabled by default.
-Source of `haskell-indentation` can be browsed [here](https://github.com/haskell/haskell-mode/blob/master/haskell-indentation.el).
-
-* **haskell-indent**: Intelligent semi-automatic indentation for
-Haskell's layout rule. The basic idea is to have `<TAB>` cycle through
-possibilities indentation points based on some clever heuristics.  The
-rationale and the implementation principles are described in more
-detail in the article Dynamic tabbing for automatic indentation with
-the layout rule published in the Journal of Functional Programming 8.5
-(1998). Its source can be browsed
-[here](https://github.com/haskell/haskell-mode/blob/master/haskell-indent.el).
-
-If you prefer to use the old `haskell-indent` mode add a line enabling it to your
-`haskell-mode-hook` in your `.emacs` file:
-
-``` lisp
-(add-hook 'haskell-mode-hook 'turn-on-haskell-indent)
-```
-
-Now you can use the `TAB` key to indent code.
 
 #### Indentation with tabs, not spaces
 
 Some projects require indenting code with tabs and forbid indenting it with spaces.  For hacking on such projects, check out [haskell-tab-indent-mode](https://spwhitton.name/tech/code/haskell-tab-indent/).
-
-### Block-based indentation
-
-`haskell-indentation` can move whole blocks to the left or to the right.
-Just mark a block and then use `TAB` or `S-TAB`.
 
 ### Using rectangular region commands
 
