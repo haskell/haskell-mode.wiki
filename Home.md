@@ -16,8 +16,6 @@ Fast links
 
 ### Manual
 
-* Display
-  * [[Browsing Haddocks]]
 * Editing
   * [[Indentation]]
     * [[Basic indentation|Indentation#basic-indentation]]
