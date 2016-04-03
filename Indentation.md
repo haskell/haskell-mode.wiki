@@ -1,8 +1,4 @@
 
-#### Indentation with tabs, not spaces
-
-Some projects require indenting code with tabs and forbid indenting it with spaces.  For hacking on such projects, check out [haskell-tab-indent-mode](https://spwhitton.name/tech/code/haskell-tab-indent/).
-
 ### Using rectangular region commands
 
 Emacs has a set of commands which operate on the region as if it were
@@ -34,10 +30,3 @@ killed rectangle.
 
 As with all Emacs modifier combos, you can type `C-x r C-h` to find out
 what keys are bound beginning with the `C-x r` prefix.
-
-### Structured indentation
-
-Another alternative is to install
-[structured-haskell-mode](https://github.com/chrisdone/structured-haskell-mode),
-which indents code by parsing the code with a full Haskell parser and
-deciding where to indent based on that.
