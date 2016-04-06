@@ -1,0 +1,1 @@
+Yesod uses quite some different quasi quotes, listed in http://www.yesodweb.com/book/yesod-for-haskellers
