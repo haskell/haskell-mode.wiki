@@ -1,5 +1,8 @@
 What Haskell Mode users are saying:
 
+> The new highlighting changes are glorious!!!
+> -- @joehillen, 2016-04-05, #haskell-mode
+
 > try this awesome combo: stack + haskell-mode
 > -- [@yamafaktory, 2015-11-20](https://twitter.com/yamafaktory/status/667829903593574400)
 
