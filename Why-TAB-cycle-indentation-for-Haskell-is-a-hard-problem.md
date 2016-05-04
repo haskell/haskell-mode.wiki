@@ -20,7 +20,7 @@ or closing braces or semicolons in places determined by keywords,
 newlines and relative amounts of indentation of lines. Informally
 layout rules is described in [Section
 2.7](https://www.haskell.org/onlinereport/lexemes.html#lexemes-layout)
-of The Haskell 98 Report, formally specified in [Section
+of The Haskell 98 Report and formally specified in [Section
 9.3](https://www.haskell.org/onlinereport/syntax-iso.html#layout).
 
 There are two major problems lurking in there.
@@ -45,9 +45,10 @@ To know if `parse-error(t)` occurs it is requires to fully implement
 Haskell parser.
 
 Let me repeat: indentation to work must fully implement Haskell
-parser that accepts every Haskell language prefix.
+parser that accepts every Haskell language prefix. This is a lot to ask!
 
-Note for example commas in this statement:
+To understand how involved and against tools available in Emacs this requirement is
+lets look closer at the commas in the following expression:
 
 ```haskell
    [ e | let x, y :: String
@@ -55,24 +56,24 @@ Note for example commas in this statement:
              y = "def", e <- x ++ y ]
 ```
 
-The `let` keyword introduces a layout block. Note that the comma
+The `let` keyword introduces a layout block. The comma
 between `x` and `y` does not produce a parse error and therefore does
 not close the block. But there is another comma just after `x = 6`
-that can't be possibly part of the `let` construct so an implicit
-closing brace is inserted at this point to close the declaration
-block.
+that can't possibly be a part of the `let` construct so an implicit
+closing brace is inserted just before it.
 
-Note that Emacs usual parenthesized expression support is too weak to
-support this case as a full grammar parser is needed to understand the
-meaning of each of the commas in the above example.
-
-Compare this to Python that defines indentation grouping by means of
+Compare this to how [Python defines indentation grouping](https://docs.python.org/2/reference/lexical_analysis.html#indentation) by means of
 lines, characters and columns, which are all concepts native to Emacs
 and therefore easy to implement. On top of that Python layout rules
-are in independent of the rest of Python syntax and therefore provide
-some useful redundancy. For example statement headers ends with a
+are independent of the rest of Python syntax and therefore provide
+a bit useful redundancy. For example statement headers ends with a
 colon and it is expected that a block follows, but the existence of
 the block is determined solely by indentation.
+
+```python
+def func():
+    pass
+```
 
 Implicit blocks open on the same line
 -------------------------------------
@@ -82,9 +83,9 @@ when a token after one of layout keywords is something else than an
 open brace. This works with tokens on separate lines or on the same
 line as the opening keyword.
 
-And this causes issues for indent-region. In theory indent-region
+And this causes issues for `indent-region`. In theory `indent-region`
 could be used to fixup aesthetics of part of the code while keeping
-semantics intact. Sadly, it is used also to fixup code indentation
+semantics intact. Sadly, `indent-region` is used also to fixup code indentation
 that some other editing command broke. The most interesting example is
 `splice` operation from `smartparens` or `paredit`. Given the code:
 
