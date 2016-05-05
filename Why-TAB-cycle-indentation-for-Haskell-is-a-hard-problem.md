@@ -1,4 +1,4 @@
-I remember when I started to use `haskell-indent` and was hit but some
+I remember when I started to use `haskell-indent` and was hit by some
 bugs in that indentation mode I though 'Boy, this can't be that hard
 to get right!'. Wow, was I wrong! And here we are, over a year into
 fixing `haskell-indentation` a decent TAB-cycle Haskell indentation is
