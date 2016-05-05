@@ -28,7 +28,7 @@ There are two major problems lurking in there.
 Context sensitive implicit blocks
 ---------------------------------
 
-Most rules look normal but one should catch your attention as a
+Most rules of layout look normal but one should catch your attention as a
 somewhat non-standard if not hipster construct:
 
 - insert a virtual '}' if parse-error(t) (Note 5)
