@@ -58,7 +58,7 @@ lets look closer at the commas in the following expression:
 
 The `let` keyword introduces a layout block, that is the easy part. Interestingly, the comma
 between `x` and `y` does not produce a parse error and therefore does
-not close the block. But there is another comma just after `x = 6`
+not close the block. But there is another comma just after `y = "def"`
 that can't possibly be a part of the `let` construct so an implicit
 closing brace is inserted just before it.
 
@@ -169,8 +169,8 @@ token boundaries.
 I kind of like how `haskell-indentation` works (it can be just Stockholm
 syndrome, though). Recursive-descent Haskell parser that drives
 `haskell-indentation` reacts to key Haskell keywords and parenthesized
-constructs. To have some form o graceful degradation
-haskell-indentation just slurps everything that it does not
+constructs. To have some form of graceful degradation
+`haskell-indentation` just slurps everything that it does not
 recognize. It works quite well if a user agrees to work in the subset
 of Haskell that does not present issues but can get royally confused
 when an unrecognized construct comes along.
