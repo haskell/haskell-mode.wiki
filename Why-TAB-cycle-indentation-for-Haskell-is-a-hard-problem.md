@@ -41,10 +41,10 @@ What does this mean? Helpful Note 5 explains (some details omitted):
 > generated so far followed by the token "}" represent a valid
 > prefix of the Haskell grammar, then parse-error(t) is true.
 
-To know if `parse-error(t)` occurs it is requires to fully implement
+To know if `parse-error(t)` occurs it is required to fully implement
 Haskell parser.
 
-Let me repeat: indentation to work must fully implement Haskell
+Let me repeat: for indentation to know when blocks close it must fully implement Haskell
 parser that accepts every Haskell language prefix. This is a lot to ask!
 
 To understand how involved and against tools available in Emacs this requirement is
@@ -56,7 +56,7 @@ lets look closer at the commas in the following expression:
              y = "def", e <- x ++ y ]
 ```
 
-The `let` keyword introduces a layout block. The comma
+The `let` keyword introduces a layout block, that is the easy part. Interestingly, the comma
 between `x` and `y` does not produce a parse error and therefore does
 not close the block. But there is another comma just after `x = 6`
 that can't possibly be a part of the `let` construct so an implicit
@@ -66,7 +66,7 @@ Compare this to how [Python defines indentation grouping](https://docs.python.or
 lines, characters and columns, which are all concepts native to Emacs
 and therefore easy to implement. On top of that Python layout rules
 are independent of the rest of Python syntax and therefore provide
-a bit useful redundancy. For example statement headers ends with a
+a bit useful redundancy. For example statement header ends with a
 colon and it is expected that a block follows, but the existence of
 the block is determined solely by indentation.
 
@@ -74,6 +74,10 @@ the block is determined solely by indentation.
 def func():
     pass
 ```
+
+It would be much easier to provide intuitive indentation grouping if it
+was defined using more fundamental concepts like chars and lines instead of 
+full Haskell grammar. It is a shame this is not the case.
 
 Implicit blocks open on the same line
 -------------------------------------
@@ -134,11 +138,17 @@ func = do
     putStrLn "ghi"
 ```
 
+It is such a shame that Haskell grammar prevents usage of `indent-region`
+in this way.
+
 Where do we go from here?
 -------------------------
 
+I've described but two harder issues with Haskell grammar definition and
+by no means it is only those two that cause headaches.
+
 Haskell grammar make the indentation problem unnecessarily hard and
-renders native Emacs concepts like indent-region impossible to use in
+renders native Emacs concepts like `indent-region` impossible to use in
 practice. `haskell-indentation` is an ambitious project and it tries
 to support most of syntactic extensions out of the box and degrade
 gracefully when a completely new syntactic construct is seen, support
@@ -151,7 +161,7 @@ Haskell+hsc, Haskell+c2hs, etc.
 and always keeps the code in a syntactically valid state. There is
 `hindent` that will standardize indentation for any valid Haskell
 program it supports. Both of this approaches require `shm` and `hindent`
-fully know the Haskell grammar and do not support Haskell-derived
+to fully know the Haskell grammar and do not support Haskell-derived
 language or newest extensions. Finally, there are ideas for simpler
 indentation modes like ones reacting only to whitespace or only to
 token boundaries.
@@ -168,6 +178,6 @@ when an unrecognized construct comes along.
 Recursive-descent parsers are easy to hack, there is an extensive test
 suite for `haskell-indentation` and most hairy places in the code are
 already untangled. Although it looks like a never ending journey each
-individual fixup is doable in finite amount of time on weekend. So
+individual fixup is doable in finite amount of time on a weekend. So
 there is way to do progress on `haskell-indentation`, sadly there
 always be something still left to fix.
