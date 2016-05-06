@@ -2,7 +2,7 @@ Welcome Haskell Mode users,
 
 Haskell Mode progress report for April 2016 ([online](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-April-2016)).
 
-For previous issue see [March 2016](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-March-2016).
+For previous issue see [March 2016](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-March-2016). Discussion on [reddit](https://www.reddit.com/r/haskell/comments/4i489f/ann_haskelllangmode_001/).
 
 ### What is Haskell Mode?
 
