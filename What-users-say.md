@@ -1,5 +1,8 @@
 What Haskell Mode users are saying:
 
+> Just my two cents. Again: great work, can't thank you enough, please keep up the good work! (-:
+> -- [@fisx, 2016-05-07](https://github.com/haskell/haskell-mode/issues/1220#issuecomment-217636365)
+
 > The new highlighting changes are glorious!!!
 > -- @joehillen, 2016-04-05, #haskell-mode
 
