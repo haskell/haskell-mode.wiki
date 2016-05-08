@@ -1,7 +1,11 @@
 What Haskell Mode users are saying:
 
->  I'm a big fan of haskell-mode [...] Just my two cents. Again: great work, can't thank you enough, please keep up the good work! (-:
+> I'm a big fan of haskell-mode [...] Just my two cents. Again: great work, can't thank you enough,
+> please keep up the good work! (-:
 > -- [@fisx, 2016-05-07](https://github.com/haskell/haskell-mode/issues/1220#issuecomment-217636365)
+
+> I really like the monthly haskell-mode updates—they give great visibility to the project and make me 
+> feel like there's progress being made. -- [@MaxGabriel, 2016-05-04](https://www.reddit.com/r/haskell/comments/4hmjnp/this_week_in_haskell_docs/d2rimmx)
 
 > The new highlighting changes are glorious!!!
 > -- @joehillen, 2016-04-05, #haskell-mode
