@@ -14,11 +14,11 @@ effects.
 
 ### Paradox of Choice
 
-Instead of viewing the world in terms of availability of choices, we
-should view the world in terms of friction required to enact
-choices. Imagine a world where choices were labeled with how difficult
-they were to fulfill like coefficients of friction. ([quote from
-here](https://medium.com/@tristanharris/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3#.d1mjwlf17)).
+> Instead of viewing the world in terms of availability of choices, we
+> should view the world in terms of friction required to enact
+> choices. Imagine a world where choices were labeled with how difficult
+> they were to fulfill like coefficients of friction. 
+> -- [Tristan Harris](https://medium.com/@tristanharris/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3#.d1mjwlf17).
 
 For example imagine all the energy required to select an indentation
 mode:
