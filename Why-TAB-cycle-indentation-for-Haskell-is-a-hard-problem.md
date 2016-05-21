@@ -6,7 +6,7 @@ not even close. Let me describe why it is such a surprisingly hard
 problem.
 
 To make things clear note that we are talking about TAB-cycle based
-indentation here, that is when a user presses TAB key he should be
+indentation here, that is when a user presses TAB key they should be
 presented with a list of syntactically valid and aesthetically
 pleasing indentation points for the line of code containing cursor
 while taking into account the surrounding context.
