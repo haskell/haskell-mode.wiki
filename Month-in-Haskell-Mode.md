@@ -8,6 +8,7 @@
 > feel like there's progress being made. -- [@MaxGabriel, 2016-05-04](https://www.reddit.com/r/haskell/comments/4hmjnp/this_week_in_haskell_docs/d2rimmx)
 
 ### 2016
+- [[Month in Haskell Mode May 2016]]
 - [[Month in Haskell Mode April 2016]]
 - [[Month in Haskell Mode March 2016]]
 - [[Month in Haskell Mode February 2016]]
