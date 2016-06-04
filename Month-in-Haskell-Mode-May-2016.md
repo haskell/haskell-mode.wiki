@@ -1,6 +1,6 @@
 Welcome Haskell Mode users,
 
-Haskell Mode progress report for May 2016 ([online](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-May-2016)).
+Haskell Mode progress report for May 2016 ([online](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-May-2016)). [Reddit discussion on /r/haskell](https://www.reddit.com/r/haskell/comments/4mi06y/month_in_haskell_mode_may_2016/).
 
 For previous issue see [April 2016](https://github.com/haskell/haskell-mode/wiki/Month-in-Haskell-Mode-April-2016).
 
@@ -92,4 +92,3 @@ https://github.com/haskell/haskell-mode/wiki
 Also drop by our IRC channel: #haskell-emacs at irc.freenode.net.
 
 Thanks!
-
